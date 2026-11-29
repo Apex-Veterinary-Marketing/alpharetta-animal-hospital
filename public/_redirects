@@ -16,3 +16,14 @@
 # Live /faq is the template placeholder ("Question" / "Answer" x6), linked from nowhere: removed (Armando QA item 5).
 /faq                                                 /                        301
 /faq/                                                /                        301
+# Added by skeleton-launch-prep 2026-11-29 (old Webflow URLs)
+/online-forms /downloadble-forms 301
+/online-forms/ /downloadble-forms 301
+/application-for-thyroid-database-form / 301
+/application-for-thyroid-database-form/ / 301
+/application-for-hips-and-elbows-dysplasia-form / 301
+/application-for-hips-and-elbows-dysplasia-form/ / 301
+/application-for-patellar-luxation-form / 301
+/application-for-patellar-luxation-form/ / 301
+/application-for-shoulder-osteochondrosis-form / 301
+/application-for-shoulder-osteochondrosis-form/ / 301

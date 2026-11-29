@@ -77,5 +77,10 @@ export default defineConfig({
     '/template/style-guide': '/',
     // Live /faq is the template's placeholder FAQ ("Question" / "Answer"), linked from nowhere.
     '/faq': '/',
+    "/online-forms": "/downloadble-forms",
+    "/application-for-thyroid-database-form": "/",
+    "/application-for-hips-and-elbows-dysplasia-form": "/",
+    "/application-for-patellar-luxation-form": "/",
+    "/application-for-shoulder-osteochondrosis-form": "/",
   },
 });
