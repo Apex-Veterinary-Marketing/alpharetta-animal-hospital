@@ -75,5 +75,7 @@ export default defineConfig({
     // Webflow's internal template pages (published in the live sitemap by mistake).
     '/template/basic-setup': '/',
     '/template/style-guide': '/',
+    // Live /faq is the template's placeholder FAQ ("Question" / "Answer"), linked from nowhere.
+    '/faq': '/',
   },
 });

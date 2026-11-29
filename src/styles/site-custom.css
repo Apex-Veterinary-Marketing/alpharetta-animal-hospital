@@ -115,3 +115,11 @@ img.blog-main-image {
 @media (max-width: 1279px) {
   img.blog-main-image { width: 87vw; }
 }
+
+/* One H1 per page: a service body's own <h1> is written as h2.as-h1 — undo the service-body h2 styling
+   (divider background, padding, the 8vw phone size) so it looks exactly like the Webflow h1. */
+.services-content-rt h2.as-h1 {
+  background-image: none;
+  padding-bottom: 0;
+  font-size: 3em;
+}

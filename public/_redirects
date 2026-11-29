@@ -13,3 +13,6 @@
 /practice-social-links/google/                       /                        301
 /practice-social-links/instagram                     /                        301
 /practice-social-links/instagram/                    /                        301
+# Live /faq is the template placeholder ("Question" / "Answer" x6), linked from nowhere: removed (Armando QA item 5).
+/faq                                                 /                        301
+/faq/                                                /                        301
