@@ -1,65 +1,89 @@
 ---
-// Practice location: address, hours, phone, map embed. Uses SiteInfo
-// fields already modeled in src/data/site.ts. Generic/token-driven; not
-// grounded in a staged real-markup reference. See Skeleton-Build-Spec.md §6.
+// "Call Or Visit Us Today!" location block — the same Webflow component (CMS Practice
+// Information) at the bottom of most live pages: phone, address, hours, social icons, map.
+// Ids as on live: #link-hours on the heading and the Hours block (the mobile callbar's "Office Hours" target),
+// #office-hours on the Address block. After Hours shows the practice's after-hours text.
 import { getSiteInfo } from "../lib/data/site";
 import { phoneHref } from "../lib/utils/phone";
-
-export interface Props {
-  heading?: string;
-}
-const { heading = "Visit Us" } = Astro.props;
+import { getAllSocialLinks } from "../lib/data/socialLinks";
+import { SOCIAL_GLYPHS, SOCIAL_LABELS } from "../lib/icons/social";
 const site = await getSiteInfo();
+const socialLinks = await getAllSocialLinks();
 ---
 
-<section class="location-section">
-  <div class="location-section__info">
-    <h2 class="location-section__heading">{heading}</h2>
-    {(site.address || site.addressLine2) && (
-      <p class="location-section__address">
-        {site.address && <>{site.address}<br /></>}{site.addressLine2}
-      </p>
-    )}
-    {site.hours && (
-      <div class="location-section__hours">
-        <h3>Hours</h3>
-        <div set:html={site.hours} />
+<div class="general-section">
+  <div class="container w-container">
+    <div class="grid-2">
+      <div id="w-node-_8d2a32e6-c560-7f26-2c88-d4084db49029-4db49026" class="content-grid-wrapper">
+        <h2 id="link-hours" class="display-2">Call Or Visit Us Today!</h2>
+        <div class="display-decoration"></div>
+        <div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item">
+        <div class="location-info-grid">
+          <div class="location-info-block">
+            <h3 class="location-info-heading">Phone</h3>
+            <a href={phoneHref(site)} class="link-text">{site.phoneNumber}</a>
+          </div>
+          {site.email && (
+          <div id="office-hours" class="location-info-block">
+            <h3 class="location-info-heading">Email</h3>
+            <a href={`mailto:${site.email}?subject=General%20Information%20Request%20-%20Website%20Lead`} class="link-text">{site.email}</a>
+          </div>
+          )}
+          <div id="office-hours" class="location-info-block">
+            <h3 class="location-info-heading">Address</h3>
+            <a href={site.addressLink ?? "#"} target={site.addressLink ? "_blank" : undefined} rel={site.addressLink ? "noopener" : undefined} class="link-text w-inline-block">
+              <div>{site.address}</div>
+              <div>{site.addressLine2}</div>
+              <div class="w-condition-invisible w-dyn-bind-empty"></div>
+            </a>
+          </div>
+          <div id="link-hours" class="location-info-block w-node-df77f689-c89f-148d-c103-240a4b6e8afb-4db49026">
+            <h3 class="location-info-heading">Hours</h3>
+            <div class="location-info-rt w-richtext" set:html={site.hours} />
+          </div>
+          {site.afterHours ? (
+          <div class="location-info-block">
+            <h3 class="location-info-heading">After Hours</h3>
+            <div class="location-info-rt w-richtext" set:html={site.afterHours} />
+          </div>
+          ) : (
+          <div class="location-info-block w-condition-invisible">
+            <h3 class="location-info-heading">After Hours</h3>
+            <div class="location-info-rt w-dyn-bind-empty w-richtext"></div>
+          </div>
+          )}
+        </div>
+        </div></div></div>
+        <div class="location-info-grid mt-1">
+          <div id="w-node-_2fd92802-b2f9-75d7-333f-2a91916beb19-4db49026" class="location-info-block">
+            <h3 class="location-info-heading">Follow Us</h3>
+            <div class="location-social-wrapper">
+              <div class="w-dyn-list">
+                <div role="list" class="social-collection-list w-dyn-items">
+                  {socialLinks.map((s) => (
+                    <div role="listitem" class="w-dyn-item">
+                      <a rel="me nofollow noopener" href={s.data.link} target="_blank" class="social-icon-link large w-inline-block" aria-label={SOCIAL_LABELS[s.data.icon]}>
+                        <div class="social-icon ci-font" aria-hidden="true">{SOCIAL_GLYPHS[s.data.icon]}</div>
+                      </a>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    )}
-    {site.phoneNumber && (
-      <a class="location-section__phone" href={phoneHref(site)}>
-        {site.phoneNumber}
-      </a>
-    )}
+      {site.mapEmbedLink && (
+        <div id="w-node-_3d02aae7-fcf7-d7ba-0587-87fd86cd8ce2-4db49026" class="location-info-map-collection-list-wrapper w-dyn-list">
+          <div role="list" class="location-info-map-collection-list w-dyn-items">
+            <div role="listitem" class="location-info-map-collection-item w-dyn-item">
+              <div class="location-map-embed w-embed w-iframe">
+                <iframe src={site.mapEmbedLink} width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title={`Map: ${site.practiceName}`}></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
   </div>
-  {site.mapEmbedLink ? (
-    <div class="location-section__map">
-      <iframe src={site.mapEmbedLink} loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to our location"></iframe>
-    </div>
-  ) : site.address && (
-    <div class="location-section__map location-section__map--placeholder" aria-hidden="true">
-      <p>Google Maps embed goes here — set <code>site.mapEmbedLink</code>.</p>
-    </div>
-  )}
-</section>
-
-<style>
-  .location-section { display: flex; flex-wrap: wrap; gap: var(--space-xl); max-width: var(--container-max); margin-inline: auto; padding: var(--space-xl) var(--space-md); }
-  .location-section__info, .location-section__map { flex: 1 1 20rem; }
-  .location-section__heading { margin: 0 0 var(--space-sm); }
-  .location-section__phone { display: inline-block; margin-block-start: var(--space-sm); font-weight: 700; color: var(--main); text-decoration: none; }
-  .location-section__map iframe { width: 100%; min-height: 20rem; border: 0; border-radius: var(--radius-md); }
-  .location-section__map--placeholder {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 20rem;
-    border: 1px dashed var(--light-grey);
-    border-radius: var(--radius-md);
-    background: var(--solid-bg);
-    color: var(--text-muted);
-    text-align: center;
-    padding: var(--space-md);
-  }
-  .location-section__map--placeholder code { font-size: 0.85em; }
-</style>
+</div>

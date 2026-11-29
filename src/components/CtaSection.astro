@@ -1,0 +1,15 @@
+---
+// "Contact Us For Availability!" band — the same Webflow component on every page that has it
+// (homepage, static pages, service pages). Webflow "Shrink In" on scroll → data-reveal="scale".
+import { getSiteInfo } from "../lib/data/site";
+const site = await getSiteInfo();
+---
+
+<div class="call-to-action-section">
+  <div class="container w-container" data-reveal="scale" data-reveal-desktop>
+    <h2 class="display-2">Contact Us For Availability!</h2>
+    <div class="cta-wrapper cta-wrapper-flex">
+      <a href="/general-information-request" class:list={["button w-inline-block", { "w--current": (Astro.url.pathname.replace(/\/$/, "") || "/") === "/general-information-request" }]}><div>Contact Us</div></a>
+    </div>
+  </div>
+</div>

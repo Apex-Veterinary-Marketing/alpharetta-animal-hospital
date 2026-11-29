@@ -1,283 +1,297 @@
 ---
-// Sitewide fixed header. Generalized from the real V2 Webflow export's
-// header.html (utility bar + primary nav with a Services flyout) — see
-// Skeleton-Build-Spec.md §6. The Services dropdown is fully dynamic
-// (one flyout per live service category) rather than hardcoding category
-// names the way the V2 source does, since Skeleton has no fixed category
-// list.
+// Alpharetta Animal Hospital header (built from the Sandy Paws / Five Mile replicas) — the live Webflow navbar's markup and class names (the agency's
+// older template: sticky white .header, .navbar with the logo, link menu and nav actions, and the
+// .navbar-slidein bar under it), so the ported stylesheet (styles/site.css) styles it exactly as on
+// Webflow. Data comes from site.ts and the services collection.
 //
-// Scroll-state color system (2026-09-08, real visual ref: ref1.jpg):
-// always sticky (position: fixed); default state is transparent
-// background + white text/icons/logo, meant to sit over a hero/banner's
-// dark overlay (see Hero.astro / PageHeaderBanner.astro, both padded to
-// render full-bleed behind this header rather than pushed below it);
-// past a small scroll threshold, .header gets is-scrolled (JS below),
-// which flips to a white background + dark text/icons/logo. The "Book
-// Now" CTA button stays solid-colored in both states — it's a button, not
-// a nav link. The mobile slide-out menu panel is exempted from the
-// swap (forced dark-on-white always, see the max-width:900px block) since
-// it's a full solid panel, not part of the transparent top bar.
-//
-// Logo: site.logoWhite/logoColor (src/data/site.ts) stack and crossfade
-// with the same scroll state, the classic two-image-variant technique.
-// Only one configured → shown plain, no crossfade. Neither configured →
-// falls back to text, which still participates in the color swap.
+// Behaviour that webflow.js used to provide is in the <script> below:
+//   - "Header" (a Webflow page-scroll interaction): over the first 5% of the page's scroll the
+//     .navbar-slidein bar grows from height 0em / opacity 0 to 3em / opacity 1.
+//   - dropdowns (Webflow data-hover="false": they open on click, at every width), including the
+//     Dental Care / Surgery submenus in Services.
+//   - the collapsed mobile menu (Webflow moves .w-nav-menu into a .w-nav-overlay with
+//     [data-nav-menu-open]; the ported CSS styles that).
+// The Services dropdown (live CMS lists, our `order` ascending = Webflow list order): the General
+// services, then a Dental Care and a Surgery submenu, then "All Services".
+// Header buttons as on live: Online Pharmacy (Vets First Choice) and Book Now (GreatPetCare portal)
+// on desktop; on phones the Call Now button is hidden (class hide, as live) and Book Now opens Covetrus.
 import { getSiteInfo } from "../lib/data/site";
-import { getAllServiceCategories } from "../lib/data/serviceCategories";
-import { getServicesByCategory } from "../lib/data/services";
-import { getAllSocialLinks } from "../lib/data/socialLinks";
-import { SOCIAL_ICON_CLASSES, SOCIAL_LABELS } from "../lib/icons/social";
 import { phoneHref } from "../lib/utils/phone";
-import { BLOG_BASE } from "../lib/data/blog";
+import { getAllServices, serviceLabel } from "../lib/data/services";
 
+const { slidein = true } = Astro.props as { slidein?: boolean | "tiny" };
 const site = await getSiteInfo();
-const categories = await getAllServiceCategories();
-const servicesByCategory = await Promise.all(
-  categories.map(async (category) => ({
-    category,
-    services: await getServicesByCategory(category.id),
-  }))
-);
-const socialLinks = await getAllSocialLinks();
+const tel = phoneHref(site);
+const services = (await getAllServices()).sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
+const inCat = (slug: string) => services.filter((s) => s.data.serviceCategory.some((c) => c.id === slug));
+const general = inCat("general");
+const submenus = [
+  { label: "Dental Care", items: inCat("dental-care") },
+  { label: "Surgery", items: inCat("surgery") },
+];
+// Phones: the live mobile "Book Now" opens Covetrus online scheduling (desktop opens the GreatPetCare portal).
+const MOBILE_BOOKING = "https://olsr3.covetrus.com/#?AID=UQz0as389QHZJHQ3TkX63C8WXtOSGJZNBWXRG6KFd&cl=1&location=5440";
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const current = (href: string) => (path === href ? { "aria-current": "page" as const } : {});
+const isCurrent = (href: string) => path === href;
+
 ---
 
 <header class="header" data-header>
-  <div class="header__utility">
-    <div class="header__utility-inner">
-      <div class="header__contact-info">
-        {site.address && (
-          <span class="header__utility-item header__utility-item--address">
-            {site.address}{site.addressLine2 ? `, ${site.addressLine2}` : ""}
-          </span>
-        )}
-        {site.phoneNumber && (
-          <a class="header__utility-item header__utility-item--phone" href={phoneHref(site)}>
-            {site.phoneNumber}
-          </a>
-        )}
+  <div class="navbar w-nav" data-collapse="medium" data-animation="default" role="banner" data-nav>
+    <div class="container navbar-container w-container">
+      <div class="nav-wrapper">
+        <a href="/" class:list={["brand w-nav-brand", { "w--current": isCurrent("/") }]} {...current("/")} aria-label={`${site.practiceName} home`}>
+          <img src={site.logoColor} loading="lazy" alt="" class="logo" />
+        </a>
+        <nav role="navigation" id="site-nav" class="nav-menu w-nav-menu" aria-label="Main" data-nav-menu>
+          <a href="/" class:list={["nav-link w-nav-link", { "w--current": isCurrent("/") }]} {...current("/")}>Home</a>
+          <div class="dropdown-wrapper w-dropdown" data-dropdown>
+            <div role="button" tabindex="0" class="nav-link dropdown-nav-link w-dropdown-toggle" aria-haspopup="menu" aria-expanded="false" data-dropdown-toggle>
+              <div class="dropdown-nav-link-icon w-icon-dropdown-toggle" aria-hidden="true"></div>
+              <div>About</div>
+            </div>
+            <nav class="dropdown-list w-dropdown-list" aria-label="About">
+              <div class="dropdown-menu">
+                <a href="/meet-the-team" class="dropdown-link" {...current("/meet-the-team")}>Meet Our Team</a>
+                <a href="#" class="dropdown-link rm-trigger" data-modal-target="reputation-widget">How'd We Do?</a>
+                <a href="/photo-gallery" class="dropdown-link" {...current("/photo-gallery")}>Virtual Office Tour</a>
+                <a href="/pet-gallery" class="dropdown-link" {...current("/pet-gallery")}>Pet Gallery</a>
+              </div>
+            </nav>
+          </div>
+          <div class="dropdown-wrapper w-dropdown" data-dropdown>
+            <div role="button" tabindex="0" class="nav-link dropdown-nav-link w-dropdown-toggle" aria-haspopup="menu" aria-expanded="false" data-dropdown-toggle>
+              <div class="dropdown-nav-link-icon w-icon-dropdown-toggle" aria-hidden="true"></div>
+              <div>Services</div>
+            </div>
+            <nav class="dropdown-list w-dropdown-list" aria-label="Services">
+              <div class="dropdown-menu">
+                <div class="w-dyn-list">
+                  <div role="list" class="w-dyn-items">
+                    {general.map((svc) => (
+                      <div role="listitem" class="w-dyn-item">
+                        <a href={`/services/${svc.id}`} class="dropdown-link w-inline-block" {...current(`/services/${svc.id}`)}><div>{serviceLabel(svc)}</div></a>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                {submenus.map((m) => (
+                  <div class="dropdown-l2-wrapper w-dropdown" data-dropdown>
+                    <div role="button" tabindex="0" class="dropdown-link dropdown-l2-link w-dropdown-toggle" aria-haspopup="menu" aria-expanded="false" data-dropdown-toggle>
+                      <div class="dropdown-l2-icon w-icon-dropdown-toggle" aria-hidden="true"></div>
+                      <div>{m.label}</div>
+                    </div>
+                    <nav class="dropdown-list-2 w-dropdown-list" aria-label={m.label}>
+                      <div class="w-dyn-list">
+                        <div role="list" class="w-dyn-items">
+                          {m.items.map((svc) => (
+                            <div role="listitem" class="w-dyn-item">
+                              <a href={`/services/${svc.id}`} class="dropdown-link w-inline-block" {...current(`/services/${svc.id}`)}><div>{serviceLabel(svc)}</div></a>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    </nav>
+                  </div>
+                ))}
+                <a href="/services" class="dropdown-link" {...current("/services")}>All Services</a>
+              </div>
+            </nav>
+          </div>
+          <div class="dropdown-wrapper w-dropdown" data-dropdown>
+            <div role="button" tabindex="0" class="nav-link dropdown-nav-link w-dropdown-toggle" aria-haspopup="menu" aria-expanded="false" data-dropdown-toggle>
+              <div class="dropdown-nav-link-icon w-icon-dropdown-toggle" aria-hidden="true"></div>
+              <div>For Pet Owners</div>
+            </div>
+            <nav class="dropdown-list w-dropdown-list" aria-label="For Pet Owners">
+              <div class="dropdown-menu">
+                <a href="/downloadble-forms" class="dropdown-link" {...current("/downloadble-forms")}>Online Forms</a>
+                <a href="/links" class="dropdown-link" {...current("/links")}>Links</a>
+                <a href="/payment-policy" class="dropdown-link" {...current("/payment-policy")}>Payment Policy</a>
+                <a href="/insurance" class="dropdown-link" {...current("/insurance")}>Insurance</a>
+                <a href="/blog" class="dropdown-link" {...current("/blog")}>Our Blogs</a>
+              </div>
+            </nav>
+          </div>
+          <a href="/contact-us" class:list={["nav-link w-nav-link", { "w--current": isCurrent("/contact-us") }]} {...current("/contact-us")}>Contact</a>
+        </nav>
+        <div class="nav-actions with-online-pharmacy">
+          <a id="w-node-_9e986785-82b6-b83e-a565-abfffbeb5018-514feb9b" href={site.pharmacyUrl} target="_blank" class="button button-color-outline online-pharmacy w-inline-block"><div class="text-block-3">Online Pharmacy</div></a>
+          <div class="nav-actions-contact nav-actions-contact-desktop">
+            <div id="w-node-_59684c1f-93ae-5225-6a8e-2e61cf6e920b-cf6e920b" class="nav-call-desktop">
+              <a href={tel} class="button button-white w-inline-block">
+                <div class="button-icon ci-font" aria-hidden="true"><span class="button-icon nav-call-icon ci-font">{"\u{e906}"}</span></div>
+                <div class="button-text phone">{site.phoneNumber}</div>
+              </a>
+            </div>
+            <a href={site.bookingUrl} target="_blank" class="button w-inline-block"><div>Book Now</div></a>
+          </div>
+          <div class="nav-actions-contact nav-actions-contact-mobile hide">
+            <div class="call-button-mobile hide">
+              <a href={tel} class="button w-inline-block" aria-label={`Call ${site.phoneNumber}`}>
+                <div class="ci-font" aria-hidden="true">&nbsp;</div>
+                <div>Call Now</div>
+              </a>
+            </div>
+          </div>
+          <div class="nav-actions-contact nav-actions-contact-mobile">
+            <div class="call-button-mobile">
+              <a href={MOBILE_BOOKING} target="_blank" class="button w-inline-block">
+                <div class="ci-font" aria-hidden="true">&nbsp;</div>
+                <div>Book Now</div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div role="button" tabindex="0" class="menu-button w-nav-button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav" data-nav-button>
+          <div class="menu-button-text">Menu</div>
+          <div class="icon w-icon-nav-menu" aria-hidden="true"></div>
+        </div>
       </div>
-      <div class="header__utility-actions">
-        {socialLinks.map((social) => (
-          <a
-            class="header__social-link"
-            href={social.data.link}
-            aria-label={SOCIAL_LABELS[social.data.icon]}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class={SOCIAL_ICON_CLASSES[social.data.icon]} aria-hidden="true"></i>
-          </a>
-        ))}
-        {site.bookingUrl && <a class="header__cta" href={site.bookingUrl}>{site.bookingLabel || "Book Now"}</a>}
+    </div>
+    <div class="w-nav-overlay" data-nav-overlay></div>
+  </div>
+  {slidein && (
+  <div class="navbar-slidein" style={slidein === "tiny" ? undefined : "width:100%;height:0em;opacity:0"} data-slidein data-slidein-mq={slidein === "tiny" ? "(max-width: 479px)" : undefined}>
+    <div class="container w-container">
+      <div class="navbar-slidein-flex">
+        <div class="div-block" data-slidein-pills>
+          <a href="/services/grooming-near-me" class="navbar-slidein-button w-button">Grooming &amp; Bath</a>
+          <a href="/services/pet-examinations-near-me" class="navbar-slidein-button w-button">Pet Examinations</a>
+        </div>
       </div>
     </div>
   </div>
-
-  <nav class="header__nav" aria-label="Primary">
-    <div class="header__nav-inner">
-      <button class="header__menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-menu">
-        <span class="header__menu-toggle-bar" aria-hidden="true"></span>
-        <span class="header__menu-toggle-bar" aria-hidden="true"></span>
-        <span class="header__menu-toggle-bar" aria-hidden="true"></span>
-        <span class="sr-only">Menu</span>
-      </button>
-
-      <a class="header__logo" href="/" aria-label={site.practiceName}>
-        {site.logoWhite && site.logoColor ? (
-          <span class="header__logo-stack">
-            <img class="header__logo-image header__logo-image--white" src={site.logoWhite} alt={site.practiceName} />
-            <img class="header__logo-image header__logo-image--color" src={site.logoColor} alt={site.practiceName} />
-          </span>
-        ) : site.logoWhite || site.logoColor ? (
-          <img class="header__logo-image" src={site.logoWhite || site.logoColor} alt={site.practiceName} />
-        ) : (
-          <span class="header__logo-text">{site.practiceName}</span>
-        )}
-      </a>
-
-      <ul class="header__menu" id="primary-menu" data-menu>
-        <li class="header__menu-item"><a class="header__menu-link" href="/">Home</a></li>
-
-        <li class="header__menu-item header__menu-item--dropdown">
-          <button class="header__menu-link header__dropdown-toggle" type="button" data-dropdown-toggle aria-expanded="false">
-            About <span class="header__caret" aria-hidden="true"></span>
-          </button>
-          {/* Fixed slot: keep all three items through any redesign (a redesign
-              once dropped How'd We Do?, the only way to open the reputation
-              widget). Rename or re-route items; don't remove them. */}
-          <ul class="header__dropdown-menu">
-            <li><a href="/meet-the-team">Meet the Team</a></li>
-            <li><a href="/photo-gallery">Photo Gallery</a></li>
-            <li><button type="button" class="header__dropdown-link-button" data-modal-target="reputation-widget">How'd We Do?</button></li>
-          </ul>
-        </li>
-
-        <li class="header__menu-item header__menu-item--dropdown">
-          <button class="header__menu-link header__dropdown-toggle" type="button" data-dropdown-toggle aria-expanded="false">
-            Services <span class="header__caret" aria-hidden="true"></span>
-          </button>
-          <ul class="header__dropdown-menu header__dropdown-menu--services">
-            {servicesByCategory.map(({ category, services }) => (
-              <li class="header__dropdown-item header__dropdown-item--has-submenu">
-                <button type="button" class="header__submenu-toggle" data-dropdown-toggle aria-expanded="false">
-                  {category.data.name} <span class="header__caret" aria-hidden="true"></span>
-                </button>
-                <ul class="header__submenu">
-                  {services.map((service) => (
-                    <li><a href={`/services/${service.id}`}>{service.data.customName || service.data.name}</a></li>
-                  ))}
-                </ul>
-              </li>
-            ))}
-            <li class="header__dropdown-item header__dropdown-item--all"><a href="/services">All Services</a></li>
-          </ul>
-        </li>
-
-        <li class="header__menu-item header__menu-item--dropdown">
-          <button class="header__menu-link header__dropdown-toggle" type="button" data-dropdown-toggle aria-expanded="false">
-            For Pet Owners <span class="header__caret" aria-hidden="true"></span>
-          </button>
-          <ul class="header__dropdown-menu">
-            <li><a href="/faq">FAQs</a></li>
-            <li><a href="/online-forms">New Patient Forms</a></li>
-            <li><a href={BLOG_BASE}>Our Blog</a></li>
-          </ul>
-        </li>
-
-        <li class="header__menu-item"><a class="header__menu-link" href="/contact-us">Contact</a></li>
-      </ul>
-
-      {site.phoneNumber && (
-        <a class="header__mobile-call" href={phoneHref(site)} aria-label={`Call us at ${site.phoneNumber}`}>
-          <span aria-hidden="true">&#128222;</span>
-        </a>
-      )}
-    </div>
-  </nav>
+  )}
 </header>
 
 <style>
-  .header {
-    position: fixed;
-    inset-block-start: 0;
-    inset-inline: 0;
-    z-index: 50;
-    background: var(--header-bg);
-    box-shadow: none;
-    transition: background-color var(--motion-duration-slow) var(--motion-ease), box-shadow var(--motion-duration-slow) var(--motion-ease);
-    color: var(--header-fg);
-  }
-  .header.is-scrolled {
-    --header-bg: var(--white);
-    --header-fg: var(--heading);
-    box-shadow: var(--shadow-header);
-  }
-
-  .header__utility { font-size: var(--font-size-sm); }
-  .header__utility-inner { max-width: var(--container-max); margin-inline: auto; padding: var(--space-xs) var(--space-md); display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); }
-  .header__contact-info { display: flex; align-items: center; gap: var(--space-md); flex-wrap: wrap; }
-  .header__utility-item { color: inherit; text-decoration: none; }
-  /* Address is address+addressLine2 joined into one string (see markup) —
-     force it to stay on one line rather than wrapping mid-address if the
-     combined string is long and the utility bar is narrow. */
-  .header__utility-item--address { white-space: nowrap; }
-  .header__utility-actions { display: flex; align-items: center; gap: var(--space-sm); }
-  .header__social-link { color: inherit; display: inline-flex; font-size: 1.1rem; }
-  .header__cta { display: inline-block; background: var(--cta); color: var(--on-cta); padding: var(--space-xs) var(--space-md); border-radius: var(--radius-sm); text-decoration: none; font-weight: 600; transition: background-color var(--motion-duration-fast) var(--motion-ease); }
-  .header__cta:hover { background: var(--cta-hover); }
-
-  .header__nav-inner { max-width: var(--container-max); margin-inline: auto; padding: var(--space-sm) var(--space-md); display: flex; align-items: center; gap: var(--space-lg); }
-  .header__logo { display: inline-flex; margin-inline-end: auto; text-decoration: none; color: inherit; }
-  .header__logo:visited { color: inherit; }
-  .header__logo-text { font-weight: 700; font-size: var(--font-size-lg); color: inherit; }
-  .header__logo-stack { position: relative; display: inline-block; block-size: var(--logo-height); }
-  .header__logo-stack .header__logo-image { display: block; block-size: var(--logo-height); inline-size: auto; transition: opacity var(--motion-duration-slow) var(--motion-ease); }
-  .header__logo-stack .header__logo-image--color { position: absolute; inset-block-start: 0; inset-inline-start: 0; opacity: 0; }
-  .header.is-scrolled .header__logo-stack .header__logo-image--white { opacity: 0; }
-  .header.is-scrolled .header__logo-stack .header__logo-image--color { opacity: 1; }
-  .header__logo > .header__logo-image { display: block; block-size: var(--logo-height); inline-size: auto; }
-
-  .header__menu-toggle { display: none; flex-direction: column; gap: 4px; background: none; border: 0; cursor: pointer; padding: var(--space-xs); order: -1; }
-  .header__menu-toggle-bar { width: 22px; height: 2px; background: currentColor; display: block; }
-
-  .header__menu { display: flex; align-items: center; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
-  .header__menu-link { background: none; border: 0; font: inherit; color: inherit; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.3em; padding: 0; }
-  .header__caret { width: 0.5em; height: 0.5em; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: rotate(45deg); margin-block-start: -0.2em; }
-
-  .header__menu-item--dropdown { position: relative; }
-  .header__dropdown-menu { position: absolute; inset-block-start: 100%; inset-inline-start: 0; min-width: 12rem; background: var(--white); box-shadow: var(--shadow-dropdown); list-style: none; margin: 0; padding: var(--space-xs) 0; display: none; z-index: 10; }
-  .header__dropdown-toggle[aria-expanded="true"] + .header__dropdown-menu,
-  .header__menu-item--dropdown:has(> [aria-expanded="true"]) > .header__dropdown-menu { display: block; }
-  .header__dropdown-menu a,
-  .header__dropdown-link-button { display: block; width: 100%; text-align: start; padding: var(--space-xs) var(--space-md); color: var(--heading); text-decoration: none; background: none; border: 0; font: inherit; cursor: pointer; }
-  .header__dropdown-menu a:hover,
-  .header__dropdown-link-button:hover { background: var(--solid-bg); }
-
-  .header__dropdown-item--has-submenu { position: relative; }
-  .header__submenu-toggle { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 0.5em; padding: var(--space-xs) var(--space-md); background: none; border: 0; font: inherit; color: var(--heading); cursor: pointer; text-align: start; }
-  .header__submenu { position: absolute; inset-inline-start: 100%; inset-block-start: 0; min-width: 12rem; background: var(--white); box-shadow: var(--shadow-dropdown); list-style: none; margin: 0; padding: var(--space-xs) 0; display: none; }
-  .header__submenu-toggle[aria-expanded="true"] + .header__submenu { display: block; }
-  .header__submenu a { display: block; padding: var(--space-xs) var(--space-md); color: var(--heading); text-decoration: none; }
-  .header__submenu a:hover { background: var(--solid-bg); }
-
-  /* color:inherit — same fix as .header__logo (2026-09-08): anchors need
-     this explicitly or the browser's default link color (blue/visited-
-     purple) wins over inheritance from --header-fg. Found while testing
-     the callbar/widget layout, unrelated to that but a real bug either way. */
-  .header__mobile-call { display: none; color: inherit; }
-  .header__mobile-call:visited { color: inherit; }
-
-  @media (max-width: 900px) {
-    .header__menu-toggle { display: inline-flex; }
-    .header__contact-info { display: none; }
-    /* The slide-out panel is a solid white sheet regardless of scroll
-       state — force dark-on-white here rather than inheriting --header-fg. */
-    .header__menu { position: fixed; inset-block-start: var(--header-height); inset-inline: 0; inset-block-end: 0; background: var(--white); flex-direction: column; align-items: stretch; padding: var(--space-md); overflow-y: auto; transform: translateX(-100%); transition: transform var(--motion-duration-base) var(--motion-ease); color: var(--heading); }
-    .header__menu.is-open { transform: translateX(0); }
-    .header__dropdown-menu, .header__submenu { position: static; box-shadow: none; padding-inline-start: var(--space-md); }
-    .header__mobile-call { display: inline-flex; align-items: center; justify-content: center; }
-  }
+  .dropdown-list-2 { display: none; }
+  .dropdown-list-2.w--open { display: block; }
 </style>
 
 <script>
-  const header = document.querySelector("[data-header]");
-  function updateHeaderScrollState() {
-    header?.classList.toggle("is-scrolled", window.scrollY > 10);
-  }
-  updateHeaderScrollState();
-  window.addEventListener("scroll", updateHeaderScrollState, { passive: true });
+  const nav = document.querySelector<HTMLElement>("[data-nav]");
+  const menu = document.querySelector<HTMLElement>("[data-nav-menu]");
+  const overlay = document.querySelector<HTMLElement>("[data-nav-overlay]");
+  const button = document.querySelector<HTMLElement>("[data-nav-button]");
+  const slidein = document.querySelector<HTMLElement>("[data-slidein]");
 
+  // "Header" page-scroll interaction: keyframes 0% (0em, opacity 0) → 5% (3em, opacity 1).
+  // On a page whose interaction runs only at one breakpoint (data-slidein-mq), the bar keeps its
+  // CSS size elsewhere.
+  const slideinMq = slidein?.dataset.slideinMq ? window.matchMedia(slidein.dataset.slideinMq) : null;
+  const onScroll = () => {
+    if (!slidein) return;
+    if (slideinMq && !slideinMq.matches) {
+      slidein.style.height = "";
+      slidein.style.opacity = "";
+      return;
+    }
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max / 0.05)) : 0;
+    slidein.style.height = `${3 * p}em`;
+    slidein.style.opacity = String(p);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll, { passive: true });
+
+  // Dropdowns (Webflow data-hover="false": they open on click)
+  const closeDropdown = (dd: Element) => {
+    const toggle = dd.querySelector(":scope > [data-dropdown-toggle]");
+    toggle?.classList.remove("w--open", "w--nav-dropdown-toggle-open");
+    toggle?.setAttribute("aria-expanded", "false");
+    dd.querySelector(":scope > .w-dropdown-list")?.classList.remove("w--open", "w--nav-dropdown-list-open");
+    dd.classList.remove("w--open", "w--nav-dropdown-open");
+    dd.querySelectorAll("[data-dropdown]").forEach(closeDropdown);
+  };
+  const inOverlay = () => !!menu?.hasAttribute("data-nav-menu-open");
+  document.querySelectorAll<HTMLElement>("[data-dropdown-toggle]").forEach((toggle) => {
+    const activate = (e: Event) => {
+      e.stopPropagation();
+      const dd = toggle.parentElement!;
+      const open = !toggle.classList.contains("w--open");
+      dd.parentElement?.querySelectorAll(":scope > [data-dropdown]").forEach((other) => other !== dd && closeDropdown(other));
+      if (!open) return closeDropdown(dd);
+      const list = dd.querySelector(":scope > .w-dropdown-list");
+      toggle.classList.add("w--open");
+      toggle.setAttribute("aria-expanded", "true");
+      list?.classList.add("w--open");
+      dd.classList.add("w--open");
+      if (inOverlay()) {
+        dd.classList.add("w--nav-dropdown-open");
+        toggle.classList.add("w--nav-dropdown-toggle-open");
+        list?.classList.add("w--nav-dropdown-list-open");
+      }
+    };
+    toggle.addEventListener("click", activate);
+    toggle.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(e); } });
+  });
   document.addEventListener("click", (e) => {
-    if (!(e.target instanceof Element)) return;
-
-    const menuToggle = e.target.closest("[data-menu-toggle]");
-    if (menuToggle) {
-      const menu = document.querySelector("[data-menu]");
-      const expanded = menuToggle.getAttribute("aria-expanded") === "true";
-      menuToggle.setAttribute("aria-expanded", String(!expanded));
-      menu?.classList.toggle("is-open", !expanded);
-      return;
-    }
-
-    const dropdownToggle = e.target.closest("[data-dropdown-toggle]");
-    if (dropdownToggle) {
-      const expanded = dropdownToggle.getAttribute("aria-expanded") === "true";
-      const parentList = dropdownToggle.parentElement?.parentElement;
-      parentList?.querySelectorAll(":scope > li > [data-dropdown-toggle]").forEach((btn) => {
-        if (btn !== dropdownToggle) btn.setAttribute("aria-expanded", "false");
-      });
-      dropdownToggle.setAttribute("aria-expanded", String(!expanded));
-      return;
-    }
-
-    if (!e.target.closest(".header__menu-item--dropdown")) {
-      document.querySelectorAll('[data-dropdown-toggle][aria-expanded="true"]').forEach((btn) => btn.setAttribute("aria-expanded", "false"));
-    }
+    if (!(e.target as Element).closest("[data-dropdown]")) document.querySelectorAll("[data-dropdown]").forEach(closeDropdown);
   });
-
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      document.querySelectorAll('[data-dropdown-toggle][aria-expanded="true"]').forEach((btn) => btn.setAttribute("aria-expanded", "false"));
-    }
+    if (e.key === "Escape") document.querySelectorAll("[data-dropdown]").forEach(closeDropdown);
   });
+
+  // Mobile menu: same moves webflow.js makes. data-animation="default", data-duration="400",
+  // easing "ease": the menu slides down from translateY(-its height) on open and back up on close;
+  // a tap outside the menu closes it (webflow.js listens on the document).
+  const home = menu?.parentElement;
+  const anchor = menu?.nextElementSibling;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const DURATION = reduceMotion ? 0 : 400;
+  let closing: number | undefined;
+  const setMenu = (open: boolean) => {
+    if (!menu || !overlay || !button || !home) return;
+    if (open === menu.hasAttribute("data-nav-menu-open") && closing === undefined) return;
+    button.classList.toggle("w--open", open);
+    button.setAttribute("aria-expanded", String(open));
+    document.querySelectorAll("[data-dropdown]").forEach(closeDropdown);
+    window.clearTimeout(closing);
+    closing = undefined;
+    if (open) {
+      overlay.appendChild(menu);
+      menu.setAttribute("data-nav-menu-open", "");
+      // webflow.js marks the top-level links of the open mobile menu (full-width blocks).
+      menu.querySelectorAll(":scope > .w-nav-link").forEach((l) => l.classList.add("w--nav-link-open"));
+      overlay.style.display = "block";
+      overlay.style.height = `${menu.offsetHeight}px`;
+      menu.style.transition = "none";
+      menu.style.transform = `translateY(-${menu.offsetHeight}px)`;
+      void menu.offsetHeight;
+      menu.style.transition = `transform ${DURATION}ms ease`;
+      menu.style.transform = "translateY(0px)";
+    } else {
+      const finish = () => {
+        closing = undefined;
+        home.insertBefore(menu, anchor ?? null);
+        menu.removeAttribute("data-nav-menu-open");
+        menu.querySelectorAll(":scope > .w-nav-link").forEach((l) => l.classList.remove("w--nav-link-open"));
+        menu.style.transition = "";
+        menu.style.transform = "";
+        overlay.style.display = "";
+        overlay.style.height = "";
+      };
+      if (!menu.hasAttribute("data-nav-menu-open") || !DURATION) return finish();
+      menu.style.transform = `translateY(-${menu.offsetHeight}px)`;
+      closing = window.setTimeout(finish, DURATION);
+    }
+  };
+  document.addEventListener("click", (e) => {
+    const t = e.target as Element;
+    if (menu?.hasAttribute("data-nav-menu-open") && !t.closest("[data-nav-menu]") && !t.closest("[data-nav-button]")) setMenu(false);
+  });
+  if (menu && overlay) {
+    new ResizeObserver(() => {
+      if (menu.hasAttribute("data-nav-menu-open")) overlay.style.height = `${menu.offsetHeight}px`;
+    }).observe(menu);
+  }
+  const toggleMenu = () => setMenu(!button?.classList.contains("w--open"));
+  button?.addEventListener("click", toggleMenu);
+  button?.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleMenu(); } });
+  window.matchMedia("(min-width: 992px)").addEventListener("change", (m) => m.matches && setMenu(false));
+  nav?.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 </script>

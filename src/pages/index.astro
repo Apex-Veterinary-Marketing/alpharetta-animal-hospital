@@ -1,99 +1,173 @@
 ---
-// Homepage. Not grounded in a staged real-markup reference (the V2
-// homepage export wasn't part of the files read for this build) — section
-// choice/order is a reasonable generic default (Hero → About Us → featured
-// services → Why Choose Us → testimonials → CTA → location), easy to
-// reorder per client. About Us added 2026-09-08, directly beneath Hero
-// per direct instruction. ReviewsBand no longer lives here — it's mounted
-// site-wide via Footer.astro (also 2026-09-08). Testimonials are
-// CMS-powered (testimonials collection, also 2026-09-08) rather than a
-// hardcoded prop array. See Skeleton-Build-Spec.md §5/§6.
+// Alpharetta Animal Hospital homepage — a 1:1 rebuild of the live Webflow homepage (site
+// 636eb8ae9dfd656ba09364e6). Markup and class names are Webflow's (styled by styles/site.css); the
+// Webflow ids that site.css uses for grid placement are kept. Page copy lives here; practice data,
+// the featured service boxes, the doctors and the social icons come from site.ts and the collections.
+//
+// - Hero: Webflow background video (public/videos/), practice name + "Alpharetta, GA" and a
+//   Contact Us button (/general-information-request), as on live.
+// - Office gallery: seven Webflow lightboxes whose lightbox item lists are EMPTY on live (href "#",
+//   "items": []), so a click opens nothing — kept that way (data-empty-lightbox stops the "#" jump);
+//   only the hover zoom runs.
+// - Featured services: the three featured services in the live (Webflow list) order.
+// - Doctor section: the doctors with show-on-home (Pam Willis, Dr. Alex Davenport), full name on
+//   the "More About" button, as on live.
+import { Image } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Hero from "../components/Hero.astro";
-import Section from "../components/Section.astro";
-import ServiceGrid from "../components/ServiceGrid.astro";
-import FeatureSplit from "../components/FeatureSplit.astro";
-import TestimonialSlider from "../components/TestimonialSlider.astro";
-import CtaBand from "../components/CtaBand.astro";
+import CtaSection from "../components/CtaSection.astro";
 import LocationSection from "../components/LocationSection.astro";
-import BeforeYourVisit from "../components/BeforeYourVisit.astro";
 import { getFeaturedServices } from "../lib/data/services";
-import { getSiteInfo } from "../lib/data/site";
-import { getAllTestimonials } from "../lib/data/testimonials";
-import { visitTips } from "../data/visit-tips";
-import bannerGeneric from "../assets/banner-generic.png";
+import { getHomeDoctors } from "../lib/data/doctors";
+import { getAllSocialLinks } from "../lib/data/socialLinks";
+import { SOCIAL_GLYPHS, SOCIAL_LABELS } from "../lib/icons/social";
+import gallery1 from "../assets/pages/index/g1-IMG_5924OPT.jpg";
+import gallery2 from "../assets/pages/index/g2-IMG_5791OPT.jpg";
+import gallery3 from "../assets/pages/index/g3-DSC01432.jpg";
+import gallery4 from "../assets/pages/index/g4-DSC01723.jpg";
+import gallery5 from "../assets/pages/index/g5-1311_DSC01834.jpg";
+import gallery6 from "../assets/pages/index/g6-IMG_5949OPT.jpg";
+import gallery7 from "../assets/pages/index/g7-1311_DSC01770.jpg";
 
-const site = await getSiteInfo();
-const featuredServices = await getFeaturedServices();
-const testimonials = await getAllTestimonials();
+const socialLinks = await getAllSocialLinks();
+const featured = (await getFeaturedServices()).sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0)).slice(0, 3);
+const doctors = await getHomeDoctors();
+
+const GALLERY_SIZES = "(max-width: 767px) 100vw, (max-width: 991px) 95vw, 940px";
+const gallery = [
+  { id: "w-node-f8a06cd7-d351-a02f-d30b-07feb84a3a21-ef42ffb6", src: gallery1, sizes: GALLERY_SIZES },
+  { id: "w-node-f8a06cd7-d351-a02f-d30b-07feb84a3a23-ef42ffb6", src: gallery2, sizes: GALLERY_SIZES },
+  { id: "w-node-f8a06cd7-d351-a02f-d30b-07feb84a3a29-ef42ffb6", src: gallery3, sizes: GALLERY_SIZES },
+  { id: "w-node-f8a06cd7-d351-a02f-d30b-07feb84a3a25-ef42ffb6", src: gallery4, sizes: "(max-width: 479px) 100vw, 300px" },
+  { id: "w-node-f8a06cd7-d351-a02f-d30b-07feb84a3a27-ef42ffb6", src: gallery5, sizes: GALLERY_SIZES },
+  { id: "w-node-f8a06cd7-d351-a02f-d30b-07feb84a3a2b-ef42ffb6", src: gallery6, sizes: GALLERY_SIZES },
+  { id: "w-node-f8a06cd7-d351-a02f-d30b-07feb84a3a2d-ef42ffb6", src: gallery7, sizes: GALLERY_SIZES },
+];
 ---
 
-<BaseLayout title={`${site.practiceName} | Veterinary Care`} titleTemplate="full" description={`Compassionate veterinary care from ${site.practiceName}.`}>
-  <Hero
-    eyebrow="Welcome to"
-    heading={site.practiceName}
-    subheading="Compassionate, comprehensive care for every stage of your pet's life."
-    ctaText={site.bookingLabel || "Book Now"}
-    ctaHref={site.bookingUrl || "/contact-us"}
-    secondaryCtaText="Our Services"
-    secondaryCtaHref="/services"
-    image={bannerGeneric}
-  />
-
-  <div data-reveal>
-    <FeatureSplit heading="About Us" ctaText="Meet the Team" ctaHref="/meet-the-team">
-      <p>A short introduction to the practice goes here — replace with real client copy about who you are, how long you've served the area, and what pet owners can expect.</p>
-    </FeatureSplit>
-  </div>
-
-  {featuredServices.length > 0 && (
-    <div data-reveal>
-      <Section tone="soft">
-        <h2 class="home-heading">Our Services</h2>
-        <ServiceGrid services={featuredServices} />
-      </Section>
+<BaseLayout
+  title="High-Quality Vet Hospital in Alpharetta, GA | Alpharetta Animal Hospital"
+  titleTemplate="full"
+  description={`If you're searching for a "vet near me" in Alpharetta, GA, look no further than Alpharetta Animal Hospital. We provide top-quality veterinary care to ensure your pet's health and well-being. Our experienced team is dedicated to offering comprehensive services tailored to your pet's needs`}
+  breadcrumb={false}
+>
+  <div class="hero">
+    <div class="hero-background w-background-video w-background-video-atom">
+      <video autoplay loop muted playsinline poster="/videos/hero-poster.jpg" style="background-image:url(&quot;/videos/hero-poster.jpg&quot;)" data-object-fit="cover" aria-hidden="true">
+        <source src="/videos/hero.mp4" type="video/mp4" />
+        <source src="/videos/hero.webm" type="video/webm" />
+      </video>
+      <div class="container w-container">
+        <div class="hero-content">
+          <h1 class="hero-heading">Alpharetta Animal Hospital</h1>
+          <div class="hero-tagline">Alpharetta, GA</div>
+          <div class="cta-wrapper cta-wrapper-flex">
+            <a href="/general-information-request" class="button w-inline-block"><div>Contact Us</div></a>
+          </div>
+        </div>
+      </div>
+      <img src="/images/site/hero-silhouette-desktop.svg" loading="lazy" width="300" height="56" alt="" class="hero-deco-desktop" />
+      <img src="/images/site/hero-silhouette-mobile.svg" loading="lazy" width="300" height="56" alt="" class="hero-deco-mobile" />
     </div>
-  )}
-
-  <div data-reveal>
-    <FeatureSplit heading="Why Choose Us" ctaText="Our Services" ctaHref="/services" reverse>
-      <p>A short paragraph about the practice's approach to care goes here — replace with real client copy.</p>
-    </FeatureSplit>
   </div>
 
-  <div data-reveal>
-    <Section tone="soft">
-      <BeforeYourVisit tips={visitTips} />
-    </Section>
+  <div class="general-section">
+    <div class="container w-container">
+      <div class="text-center">
+        <h2 class="display-2">History of Alpharetta Animal Hospital</h2>
+        <div class="tagline">Founded in 1973 by Dr. Hines, Alpharetta Animal Hospital has been a trusted cornerstone of the North Fulton community for more than five decades. Dr. Hines built the practice on a foundation of compassionate care, integrity, and strong relationships with local families. He remained a dedicated and beloved part of the hospital until his passing, leaving behind a legacy that continues to shape the way we practice medicine today.<br />&zwj;<br />As Alpharetta grew from a small rural town into one of Georgia’s most vibrant suburban communities, the hospital grew right alongside it. What began as a modest two-doctor practice has evolved into a full-service veterinary hospital known for its high medical standards, surgical expertise, and commitment to exceptional patient care. Through every chapter of growth, Dr. Hines’ philosophy—treat every pet like family and every client with honesty and kindness—remains at the heart of the practice.<br /><br />Today, the hospital is owned by Pam, Dr. Hines’ daughter, who continues to uphold the values and vision her father established. Under her leadership, Alpharetta Animal Hospital blends the warmth of a long-standing neighborhood clinic with the advanced technology and modern medicine of a contemporary veterinary center.<br /><br />For more than 50 years, generations of families have trusted us with the care of their pets—a testament to the strong foundation laid by Dr. Hines and the enduring commitment of our team. As we look to the future, our mission remains unchanged: to provide outstanding, compassionate veterinary care to every pet who walks through our doors.<br /></div>
+      </div>
+      <div class="mt-2">
+        <div class="gallery-grid">
+          {gallery.map((g) => (
+            <a href="#" data-empty-lightbox id={g.id} class="office-gallery-lightbox w-inline-block w-lightbox" aria-label="Office photo">
+              <Image src={g.src} alt="" widths={[500, 800, 1080, 1600, g.src.width].filter((w) => w <= g.src.width)} sizes={g.sizes} class="office-gallery-thumbnail gallery" />
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
   </div>
 
-  <div data-reveal>
-    {/* dark tone, added with Section (2026-09-21) — proves the tone system's
-       heading/link contrast fix on a real page; also closes a real gap this
-       block had (every other home section has an intro heading, this
-       didn't). "alt" tone is Section's other dark option, meant for a
-       section with a real background image behind it — nothing on this
-       page needs that yet (see Plan.md item A4), so it isn't demoed here. */}
-    <Section tone="dark">
-      <h2 class="home-heading">What Our Clients Say</h2>
-      <TestimonialSlider
-        testimonials={testimonials.map((t) => ({
-          name: t.data.name,
-          testimonial: t.data.testimonial,
-          image: t.data.image,
-          imageAltText: t.data.imageAltText,
-        }))}
-      />
-    </Section>
+  <div>
+    <div class="container w-container">
+      <div class="home-social-wrapper">
+        <div class="w-dyn-list">
+          <div role="list" class="social-collection-list social-collection-list-home w-dyn-items">
+            {socialLinks.map((s) => (
+              <div role="listitem" class="w-dyn-item">
+                <a rel="me nofollow noopener" href={s.data.link} target="_blank" class="social-icon-link w-inline-block" aria-label={SOCIAL_LABELS[s.data.icon]}>
+                  <div class="social-icon ci-font" aria-hidden="true">{SOCIAL_GLYPHS[s.data.icon]}</div>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <CtaBand heading="Ready to schedule a visit?" />
-
-  <div data-reveal>
-    <LocationSection />
+  <div class="deco-section">
+    <img src="/images/site/color-silhouette-desktop.svg" loading="lazy" alt="" />
+    <div class="container w-container"></div>
   </div>
+
+  <div class="filled-section overlay-image">
+    <div class="container full-container w-container">
+      <div class="text-center">
+        <h2 class="display-2 white-text">Veterinary Services <span class="display-small">in Alpharetta, Georgia</span></h2>
+        <div class="mt-2 w-dyn-list">
+          <div role="list" class="grid-3 w-dyn-items">
+            {featured.map((svc) => (
+              <div role="listitem" class="featured-service-box w-dyn-item">
+                {svc.data.serviceIcon && <img alt="" loading="lazy" src={svc.data.serviceIcon.src} class="graphic-icon featured-service-box-icon" />}
+                <h3 class="featured-service-heading">{svc.data.featuredHeading}</h3>
+                <p class="featured-service-box-text">{svc.data.featuredText}</p>
+                <div class="cti-wrapper">
+                  <a href={`/services/${svc.id}`} class="button button-color-outline button-inline-block w-button">Learn More</a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="general-section">
+    <div class="container w-container">
+      <div class="w-dyn-list">
+        {doctors.length ? (
+        <div role="list" class="w-dyn-items">
+          {doctors.map((doc) => (
+            <div role="listitem" class="grid-2 w-dyn-item">
+              <div id="w-node-_90fc006c-d2f2-99d6-614b-9e1bd7b17f24-ef42ffb6" class="content-grid-wrapper">
+                <h2 class="display-2">{doc.data.name}</h2>
+                <div class="content-rt w-richtext" set:html={doc.data.bioShort} />
+                <div class="cti-wrapper">
+                  <div class="inline-block">
+                    <a href="/meet-the-team" class="button button-color-outline w-inline-block"><div class="text-block-2">More About&nbsp; </div><div class="text-block">{doc.data.shortName}</div></a>
+                  </div>
+                </div>
+              </div>
+              {doc.data.mainImage && (
+                <Image src={doc.data.mainImage} alt="Doctor's Headshot" widths={[500, 800, 1080, 1600, doc.data.mainImage.width].filter((w) => w <= doc.data.mainImage!.width)} sizes="100vw" id="w-node-bcc7b420-5e5d-5151-e155-707f4c3ef12b-ef42ffb6" class="grid-image drs-homepage" />
+              )}
+            </div>
+          ))}
+        </div>
+        ) : (
+        <div class="w-dyn-empty"><div>No items found.</div></div>
+        )}
+      </div>
+    </div>
+  </div>
+
+  <CtaSection />
+
+  <LocationSection />
 </BaseLayout>
 
-<style>
-  .home-heading { text-align: center; margin: 0 0 var(--space-lg); }
-</style>
+<script>
+  // Live lightboxes have no items: a click does nothing (webflow.js swallows the "#" link).
+  document.querySelectorAll<HTMLAnchorElement>("[data-empty-lightbox]").forEach((a) => a.addEventListener("click", (e) => e.preventDefault()));
+</script>

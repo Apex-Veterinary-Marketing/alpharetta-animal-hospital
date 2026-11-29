@@ -1,0 +1,107 @@
+/*
+ * Alpharetta Animal Hospital — the Webflow site's custom code (Site settings → head / footer code),
+ * ported as-is so pages render the same. Values that are colors would need tokens;
+ * there are none here.
+ */
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Header mobile call button */
+.nav-call-desktop .button {
+  padding: 0.5em 0;
+  font-size: 1.125em;
+}
+.nav-actions-contact-mobile .button {
+  padding: 1em 1em;
+  font-size: 0.9em;
+}
+
+/* Paw-print bullets in rich text (the Webflow template bullet SVGs) */
+.services-content-rt ul,
+.content-rt ul {
+  padding-left: 0.5em;
+  list-style: none;
+}
+.services-content-rt ul li,
+.content-rt ul li {
+  position: relative;
+  padding-left: 2em;
+  list-style: none;
+  vertical-align: top;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+.services-content-rt ul li::before,
+.content-rt ul li::before {
+  content: url("/images/site/bullet-paw.svg");
+  position: absolute;
+  top: -0.375em;
+  bottom: auto;
+  left: 0;
+  right: auto;
+  font-weight: bold;
+  font-size: 2em;
+  width: 0.6em;
+}
+.services-content-rt ul li:nth-child(odd)::before,
+.content-rt ul li:nth-child(odd)::before {
+  content: url("/images/site/bullet-paw-2.svg");
+}
+
+/* Webflow scroll interactions limited to breakpoints: data-reveal-desktop = "main" only (≥992px),
+   data-reveal-tablet = "main,medium" (≥768px). Below that the element is simply shown. */
+@media (max-width: 991px) {
+  .motion-ready [data-reveal][data-reveal-desktop] { opacity: 1; transform: none; transition: none; }
+}
+@media (max-width: 767px) {
+  .motion-ready [data-reveal][data-reveal-tablet] { opacity: 1; transform: none; transition: none; }
+}
+
+/* UserWay accessibility button (footer code) */
+body .uwy.userway_p1 .userway_buttons_wrapper {
+  top: auto !important;
+  right: auto !important;
+  left: 4.5em !important;
+  bottom: 1.25em !important;
+}
+/* Mobile */
+@media only screen and (max-width: 1080px) {
+  body .uwy.userway_p1 .userway_buttons_wrapper {
+    top: auto !important;
+    right: -2em !important;
+    left: auto !important;
+    bottom: 18px !important;
+  }
+}
+/* iPad */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  body .uwy.userway_p1 .userway_buttons_wrapper {
+    top: auto !important;
+    right: 3em !important;
+    left: auto !important;
+    bottom: 18px !important;
+  }
+}
+
+/* One H1 per page (Armando QA): blog titles render as h2 when the post body has its own h1, and service
+   grid card titles are h2 (Webflow uses h1). These keep the h1 look exactly. */
+.as-h1 {
+  margin-top: 0;
+  font-family: Friz quadrata, sans-serif;
+  margin-bottom: .5em;
+  font-size: 3em;
+  font-weight: 700;
+  line-height: 1;
+}
+h2.service-link-heading,
+h2.display-2.form {
+  line-height: 1;
+}
+
+/* Mobile QA (Armando): while the scroll interaction grows .navbar-slidein from 0 to 3em, its pills hung
+   below the bar over the page content. Clip them to the bar; at full height they fit, so nothing changes. */
+.navbar-slidein {
+  overflow: hidden;
+}

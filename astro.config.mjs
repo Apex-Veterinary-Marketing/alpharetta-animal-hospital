@@ -63,4 +63,17 @@ export default defineConfig({
   // sitemap() lists every route; singleSitemap turns that into /sitemap.xml,
   // which robots.txt (src/pages/robots.txt.ts) points to.
   integrations: [sitemap(), singleSitemap],
+  // Alpharetta Animal Hospital: Webflow CMS / template URLs (also real 301s in public/_redirects) that the live sitemap lists point home
+  // (as on the earlier replicas): they have no content of their own on the live site.
+  redirects: {
+    // Webflow's stray CMS template pages (Practice Information / Practice Social Links): only the
+    // location block between header and footer.
+    '/practice-information/practice': '/',
+    '/practice-social-links/facebook': '/',
+    '/practice-social-links/google': '/',
+    '/practice-social-links/instagram': '/',
+    // Webflow's internal template pages (published in the live sitemap by mistake).
+    '/template/basic-setup': '/',
+    '/template/style-guide': '/',
+  },
 });
