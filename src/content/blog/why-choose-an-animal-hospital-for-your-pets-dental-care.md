@@ -1,5 +1,6 @@
 ---
 name: "Why Choose an Animal Hospital for Your Pet’s Dental Care"
+publishedLabel: "June 24, 2026"
 pubDate: "2026-06-24"
 createdOn: "2026-06-24T16:08:38.733Z"
 titleTag: "Why Choose an Animal Hospital for Your Pet’s Dental Care | A"

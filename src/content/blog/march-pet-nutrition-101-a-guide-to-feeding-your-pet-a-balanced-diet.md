@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition 101: A Guide to Feeding Your Pet a Balanced Diet"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-03-27"
 createdOn: "2023-09-27T18:47:07.808Z"
 titleTag: "Pet Nutrition 101: Feeding Your Pet a Balanced Diet at Alpharetta Animal Hospital"

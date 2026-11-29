@@ -1,5 +1,6 @@
 ---
 name: "Pet Behavior: Understanding and Managing Aggression in Dogs"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-09-27"
 createdOn: "2023-09-27T18:47:11.827Z"
 titleTag: "Manage Dog Aggression at Alpharetta Animal Hospital"

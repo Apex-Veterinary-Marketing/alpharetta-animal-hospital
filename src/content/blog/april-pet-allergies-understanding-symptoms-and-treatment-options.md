@@ -1,5 +1,6 @@
 ---
 name: "Pet Allergies: Understanding Symptoms and Treatment Options"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-04-10"
 createdOn: "2023-09-27T18:47:00.829Z"
 titleTag: "Pet Allergies: Understanding Symptoms & Treatment at Alpharetta Animal Hospital- 80 Milton Avenue Alpharetta, GA 30009"

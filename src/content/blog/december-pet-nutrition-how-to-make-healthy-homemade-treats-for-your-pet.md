@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition: How to Make Healthy Homemade Treats for Your Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-12-13"
 createdOn: "2023-09-27T18:47:03.158Z"
 titleTag: "Healthy Homemade Treats for Your Pet at Alpharetta Animal Hospital - Visit us at 80 Milton Avenue Alpharetta, GA 30009 or Call (770) 475-7613"

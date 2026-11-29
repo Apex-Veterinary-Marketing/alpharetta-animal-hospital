@@ -1,5 +1,6 @@
 ---
 name: "Preventing Parasites in Pets: A Comprehensive Guide to Flea, Tick, and Heartworm Prevention"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-03-20"
 createdOn: "2023-09-27T18:47:07.938Z"
 titleTag: "Preventing Parasites in Pets: A Comprehensive Guide at Alpharetta Animal Hospital"

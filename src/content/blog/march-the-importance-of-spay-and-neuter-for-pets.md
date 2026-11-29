@@ -1,5 +1,6 @@
 ---
 name: "The Importance of Spay and Neuter for Pets"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-03-06"
 createdOn: "2023-09-27T18:47:08.749Z"
 titleTag: "The Importance of Spay and Neuter for Pets at Alpharetta Animal Hospital"

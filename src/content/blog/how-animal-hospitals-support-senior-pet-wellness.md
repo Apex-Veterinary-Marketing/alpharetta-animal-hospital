@@ -1,5 +1,6 @@
 ---
 name: "How Animal Hospitals Support Senior Pet Wellness"
+publishedLabel: "August 26, 2026"
 pubDate: "2026-08-26"
 createdOn: "2026-08-26T16:05:20.284Z"
 titleTag: "How Animal Hospitals Support Senior Pet Wellness | Alpharett"

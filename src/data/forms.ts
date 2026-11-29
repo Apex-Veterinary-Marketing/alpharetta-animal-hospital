@@ -47,7 +47,10 @@
 // placeholder instead — safe to fill these in one at a time during client
 // intake, never blocks a build.
 export const gravityFormEmbeds: Record<string, string> = {
-  // Alpharetta Animal Hospital: filled in after the homepage approval (new GF forms from the [PRACTICE] templates).
+  // Alpharetta Animal Hospital (2026-11-29): new forms from the [PRACTICE] templates, Send To info@alpharettaanimalhospital.com
+  // (the address on the practice's existing forms 120-131). The live form pages' own GF embeds (120-124, 127) stay in their pages.
+  "general-information-request": `<iframe src="//onboarding.apexveterinarymarketing.com/gfembed/?f=1062" width="100%" height="500" frameBorder="0" class="gfiframe"></iframe>`,
+  "reputation-feedback": `<iframe src="//onboarding.apexveterinarymarketing.com/gfembed/?f=1063" width="100%" height="500" frameBorder="0" class="gfiframe"></iframe>`,
 };
 
 export const formEndpoints: Record<string, string | undefined> = {

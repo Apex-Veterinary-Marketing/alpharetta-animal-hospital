@@ -1,5 +1,6 @@
 ---
 name: "Pet Behavior: How to Stop Your Dog from Barking Excessively"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-10-25"
 createdOn: "2023-09-27T18:47:10.903Z"
 titleTag: "Pet Mental Health Matters: Recognize & Address Anxiety & Depression at Alpharetta Animal Hospital"

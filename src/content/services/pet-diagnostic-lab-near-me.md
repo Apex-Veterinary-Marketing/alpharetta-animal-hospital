@@ -5,7 +5,7 @@ order: 16
 serviceIcon: "../../assets/services/pet-diagnostic-lab-near-me-icon.svg"
 pageHeaderImage: "../../assets/services/pet-diagnostic-lab-near-me-header.jpg"
 contentBlocks:
-  - body: "<h2>Veterinary Diagnostic Laboratory in Alpharetta, GA</h2><p>Our diagnostic laboratory allows us to perform many types of testing that can aid in the diagnosis and treatment of your pet. Our state-of-the-art equipment allows us to diagnose your pet in-house in most cases. With serious illnesses that need diagnostics, time is of the essence. Call us now for more information at <a href=\"tel:+7703434121\">(770) 475-7613</a>.</p>"
+  - body: "<h2>Veterinary Diagnostic Laboratory in Alpharetta, GA</h2><p>Our diagnostic laboratory allows us to perform many types of testing that can aid in the diagnosis and treatment of your pet. Our state-of-the-art equipment allows us to diagnose your pet in-house in most cases. With serious illnesses that need diagnostics, time is of the essence. Call us now for more information at <a href=\"tel:+17703434121\">(770) 475-7613</a>.</p>"
     image: "../../assets/services/pet-diagnostic-lab-near-me-1.jpg"
   - body: "<p>Vet Lab Tests Performed in Alpharetta Include:</p><ul><li>Blood Tests</li><li>Urine Tests</li><li>Virus Tests</li></ul>"
     image: "../../assets/services/pet-diagnostic-lab-near-me-2.jpg"

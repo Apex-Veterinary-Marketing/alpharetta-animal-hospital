@@ -1,0 +1,76 @@
+---
+// /general-information-request — converted from the live Webflow page by webflow-migrations/_tools/build_page_full.py;
+// markup, ids and class names are Webflow's (styled by styles/site.css). SEO title and description are the live ones.
+import LocationSection from "../components/LocationSection.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import GravityFormIframe from "../components/GravityFormIframe.astro";
+import { formEndpoints, gravityFormEmbeds } from "../data/forms";
+import CtaSection from "../components/CtaSection.astro";
+import img_template_main_cover_image from "../assets/site/template-main-cover-image.jpg";
+import img__frente__white_v02 from "../assets/pages/general-information-request/_frente_-white_v02.png";
+---
+
+<BaseLayout title={"Have General Questions For Our Staff?"} titleTemplate="full" description={"Do you have general questions about your pet's health? We provide exceptional veterinary care services at Alpharetta Animal Hospital in Alpharetta, GA, and can answer any questions you may have."} breadcrumb={"General Information Request"}>
+<div class="page-header">
+<div class="container w-container">
+<div class="page-header-content">
+<h1 class="display-1">General Information Request</h1></div></div>
+<div class="page-header-overlay"></div>
+<Image src={img_template_main_cover_image} alt="" widths={[800, 1280, 1920]} sizes="(max-width: 1920px) 100vw, 1920px" class="page-header-background-image" />
+<Image src={img__frente__white_v02} alt="" widths={[500, 800, 1080, img__frente__white_v02.width]} sizes="(max-width: 991px) 100vw, 50vw" class="hero-deco-desktop" />
+<img src="/images/pages/general-information-request/frente_-white_v02.svg" width="300" height="56" alt="" class="hero-deco-mobile" /></div>
+<div class="general-section">
+<div class="container w-container">
+<div class="grid-3">
+<div id="w-node-ae8da7a8-bc66-cdeb-b905-9e9bac68fd0a-e942ffcd">
+{gravityFormEmbeds["general-information-request"] ? (
+<Fragment>
+<GravityFormIframe formId="general-information-request" title="General Information Request" />
+</Fragment>
+) : (
+<div id="w-node-_6afc86f2-f268-d374-36c5-4fabbe277527-e942ffcd" class="w-form">
+<form id="wf-form-General-Information-Request" name="wf-form-General-Information-Request" class="form-grid" data-form="general-information-request" data-endpoint={formEndpoints["general-information-request"]}>
+<div id="w-node-_36f3f95b-38dd-c7ea-9f95-3a164a339a8f-e942ffcd" class="field-group">
+<label for="name" class="field-label">Name<span class="field-label-required">*</span></label>
+<input class="field-input w-input" maxlength="256" name="name" placeholder="" type="text" id="name" required /></div>
+<div id="w-node-_52036c58-930e-4f10-afa5-3a279066cf56-e942ffcd" class="field-group">
+<label for="email" class="field-label">Email Address<span class="field-label-required">*</span></label>
+<input class="field-input w-input" maxlength="256" name="email" placeholder="" type="email" id="email" required /></div>
+<div id="w-node-_2b914cbc-aa87-c3fd-c566-b12a4138135a-e942ffcd" class="field-group">
+<label for="Subject" class="field-label">Subject</label>
+<input class="field-input w-input" maxlength="256" name="Subject" placeholder="" type="text" id="Subject" /></div>
+<div id="w-node-c7f641ac-e49c-b0ed-efb7-a94187be864e-e942ffcd" class="field-group">
+<label for="Message" class="field-label">Your Message<span class="field-label-required"></span></label>
+<textarea placeholder="" maxlength="5000" id="Message" name="Message" class="field-input w-input"></textarea></div>
+<input type="submit" data-wait="Please wait..." class="button w-button" value="Send" /></form>
+<div class="success-message w-form-done">
+<div>Thank you! Your submission has been received!</div></div>
+<div class="w-form-fail">
+<div>Oops! Something went wrong while submitting the form.</div></div></div>
+)}</div>
+<div id="w-node-ff3607b7-8ed1-bd75-53cf-9fc2683905dd-683905dd">
+<div class="w-dyn-list">
+<div role="list" class="w-dyn-items">
+<div role="listitem" class="w-dyn-item">
+<h2 class="display-3">Alpharetta Animal Hospital</h2></div></div></div>
+<div class="mt-2 w-dyn-list">
+<div role="list" class="w-dyn-items">
+<div role="listitem" class="grid-1 w-dyn-item">
+<a href="tel:+17703434121" class="contact-link-block w-inline-block">
+<div>Phone:</div>
+<div class="divider-1"></div>
+<div>(770) 475-7613</div></a>
+<a rel="nofollow" href="https://goo.gl/maps/4a93XkE8Ue5z6wwK9" target="_blank" class="link-text w-inline-block">
+<div>80 Milton Avenue</div>
+<div>Alpharetta, GA 30009</div></a></div></div></div></div></div></div></div>
+<div class="general-section">
+<div class="container w-container">
+<h2 class="display-2 text-center">Patient Forms</h2>
+<div class="grid-4 patient-form-grid">
+<div id="w-node-_263eb6cf-e2da-6797-d558-ad0b24804030-2480402b"></div>
+<a href="#" class="button button-medium patient-form-button w-button">New Client <span class="patient-form-button-span">Form</span></a>
+<a href="#" class="button button-medium patient-form-button w-button">Additional Pet <span class="patient-form-button-span">Form</span></a></div></div></div>
+<CtaSection />
+<LocationSection />
+</BaseLayout>

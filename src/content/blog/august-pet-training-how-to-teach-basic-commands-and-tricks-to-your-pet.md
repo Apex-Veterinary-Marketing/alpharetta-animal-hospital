@@ -1,5 +1,6 @@
 ---
 name: "Pet Training: How to Teach Basic Commands and Tricks to Your Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-08-21"
 createdOn: "2023-09-27T18:47:01.958Z"
 titleTag: "Pet Training at Alpharetta Animal Hospital: Basic Commands & Tricks for a Strong Bond"

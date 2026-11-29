@@ -1,5 +1,6 @@
 ---
 name: "Everything You Need to Know Before Flying with Your Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-06-30"
 createdOn: "2023-06-30T21:42:31.668Z"
 titleTag: "Everything You Need to Know Before Flying with Your Pet"

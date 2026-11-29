@@ -1,5 +1,6 @@
 ---
 name: "Asthma in Cats: Causes and Effective Treatment Options"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-04-28"
 createdOn: "2023-04-28T02:17:00.061Z"
 titleTag: "Asthma in Cats: Causes and Effective Treatment Options"

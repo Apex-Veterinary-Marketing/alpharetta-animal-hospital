@@ -1,5 +1,6 @@
 ---
 name: "Pet Dental Health Month: The Importance of Oral Care for Pets"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-04-17"
 createdOn: "2023-09-27T18:47:00.810Z"
 titleTag: "February Pet Dental Health Month at Alpharetta Animal Hospital: Keep Your Pet's Teeth and Gums Healthy"

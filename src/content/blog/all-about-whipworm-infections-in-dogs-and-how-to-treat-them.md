@@ -1,5 +1,6 @@
 ---
 name: "All About Whipworm Infections in Dogs and How To Treat Them"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-04-17"
 createdOn: "2023-04-17T23:57:31.901Z"
 titleTag: "All About Whipworm Infections in Dogs and How To Treat Them"

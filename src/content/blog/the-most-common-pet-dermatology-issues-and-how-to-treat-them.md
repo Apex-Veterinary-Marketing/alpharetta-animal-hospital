@@ -1,5 +1,6 @@
 ---
 name: "The Most Common Pet Dermatology Issues and How to Treat Them"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-03-16"
 createdOn: "2023-03-16T01:29:56.828Z"
 titleTag: "The Most Common Pet Dermatology Issues and How to Treat Them"

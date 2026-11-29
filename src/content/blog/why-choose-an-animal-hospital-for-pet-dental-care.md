@@ -1,5 +1,6 @@
 ---
 name: "Why Choose an Animal Hospital for Pet Dental Care"
+publishedLabel: "October 21, 2026"
 pubDate: "2026-10-21"
 createdOn: "2026-10-21T16:05:32.570Z"
 titleTag: "Why Choose an Animal Hospital for Pet Dental Care | Alpharet"

@@ -1,5 +1,6 @@
 ---
 name: "Pet Training: How to Teach Your Dog to be a Therapy Dog"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-11-08"
 createdOn: "2023-09-27T18:47:10.114Z"
 titleTag: "Pet Training For Therapy Dogs: At Alpharetta Animal Hospital, Empower Your Pet to Help Others"

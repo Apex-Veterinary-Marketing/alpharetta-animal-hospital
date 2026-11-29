@@ -1,5 +1,6 @@
 ---
 name: "Rainy Day Pet Safety Tips for Alpharetta Pet Owners"
+publishedLabel: "April 8, 2026"
 pubDate: "2026-04-08"
 createdOn: "2026-04-08T10:04:25.951Z"
 titleTag: "Rainy Day Pet Safety Tips for Alpharetta Pet Owners"

@@ -1,5 +1,6 @@
 ---
 name: "Essential Summer Pet Safety Tips From Your Animal Hospital"
+publishedLabel: "July 1, 2026"
 pubDate: "2026-07-01"
 createdOn: "2026-07-01T16:09:30.359Z"
 titleTag: "Essential Summer Pet Safety Tips From Your Animal Hospital |"

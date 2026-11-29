@@ -1,5 +1,6 @@
 ---
 name: "Pet Safety: How to Keep Your Pet Safe During Summer Travel"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-05-15"
 createdOn: "2023-09-27T18:47:08.924Z"
 titleTag: "Pet Safety: How to Keep Your Pet Safe During Summer Travel with Alpharetta Animal Hospital"

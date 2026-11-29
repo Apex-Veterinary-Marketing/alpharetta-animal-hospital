@@ -1,5 +1,6 @@
 ---
 name: "Understanding Pet Ear Surgery: What Alpharetta Owners Should Know"
+publishedLabel: "January 21, 2026"
 pubDate: "2026-01-21"
 createdOn: "2026-01-21T11:05:26.194Z"
 titleTag: "Understanding Pet Ear Surgery: What Alpharetta Owners Should Know"

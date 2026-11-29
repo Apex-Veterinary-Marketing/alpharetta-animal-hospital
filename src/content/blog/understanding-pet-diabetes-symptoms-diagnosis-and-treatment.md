@@ -1,5 +1,6 @@
 ---
 name: "Understanding Pet Diabetes: Symptoms, Diagnosis, and Treatment"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-10-04"
 createdOn: "2023-09-27T18:47:11.672Z"
 titleTag: "Pet Diabetes: Symptoms, Diagnosis, and Treatment at Alpharetta Animal Hospital"

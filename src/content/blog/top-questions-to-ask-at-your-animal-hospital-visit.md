@@ -1,5 +1,6 @@
 ---
 name: "Top Questions to Ask at Your Animal Hospital Visit"
+publishedLabel: "October 14, 2026"
 pubDate: "2026-10-14"
 createdOn: "2026-10-14T16:05:43.373Z"
 titleTag: "Top Questions to Ask at Your Animal Hospital Visit | Alphare"

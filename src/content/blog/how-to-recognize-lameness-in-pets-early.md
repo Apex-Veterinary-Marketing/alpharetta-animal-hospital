@@ -1,5 +1,6 @@
 ---
 name: "How to Recognize Lameness in Pets Early"
+publishedLabel: "December 10, 2025"
 pubDate: "2025-12-10"
 createdOn: "2025-12-10T11:06:43.042Z"
 titleTag: "How to Recognize Lameness in Pets Early"

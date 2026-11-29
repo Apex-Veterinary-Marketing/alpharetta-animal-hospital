@@ -1,5 +1,6 @@
 ---
 name: "Pet Dental Health: How to Clean and Care for Your Pet's Teeth at Home"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-09-20"
 createdOn: "2023-09-27T18:47:11.962Z"
 titleTag: "Pet Dental Health: Caring for Your Furry Friend at Alpharetta Animal Hospital"

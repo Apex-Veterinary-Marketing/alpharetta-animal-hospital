@@ -1,21 +1,129 @@
 ---
-// /services — the live Webflow Services page: banner, every service as a .service-link-block
-// card (A–Z by CMS name, components/ServiceLinkGrid.astro), the CTA band and the location block.
-// SEO title and description are the live ones.
-import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHeader from "../../components/PageHeader.astro";
-import ServiceLinkGrid from "../../components/ServiceLinkGrid.astro";
-import CtaSection from "../../components/CtaSection.astro";
+// /services — converted from the live Webflow page by webflow-migrations/_tools/build_page_full.py;
+// markup, ids and class names are Webflow's (styled by styles/site.css). SEO title and description are the live ones.
 import LocationSection from "../../components/LocationSection.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import CtaSection from "../../components/CtaSection.astro";
+import img_template_main_cover_image from "../../assets/site/template-main-cover-image.jpg";
+import img__frente__white_v02 from "../../assets/pages/services/_frente_-white_v02.png";
 ---
 
-<BaseLayout title="Our Services I Alpharetta Animal Hospital" titleTemplate="full" description={"Dr. Perales is a highly-rated, experienced veterinarian at Alpharetta Animal Hospital in Alpharetta, GA! Our compassionate staff treats your pet like one of their own. Call us today to schedule your appointment and receive quality veterinary care for your pet."} breadcrumb="Veterinary Services">
-  <PageHeader title="Veterinary Services" />
-  <div class="general-section">
-    <div class="container w-container">
-      <ServiceLinkGrid />
-    </div>
-  </div>
-  <CtaSection />
-  <LocationSection />
+<BaseLayout title={"Our Services I Alpharetta Animal Hospital"} titleTemplate="full" description={"Dr. Perales is a highly-rated, experienced veterinarian at Alpharetta Animal Hospital in Alpharetta, GA! Our compassionate staff treats your pet like one of their own. Call us today to schedule your appointment and receive quality veterinary care for your pet."} breadcrumb={"Veterinary Services"}>
+<div class="page-header">
+<div class="container w-container">
+<div class="page-header-content">
+<h1 class="display-1">Veterinary Services</h1></div></div>
+<div class="page-header-overlay"></div>
+<Image src={img_template_main_cover_image} alt="" widths={[800, 1280, 1920]} sizes="(max-width: 1920px) 100vw, 1920px" class="page-header-background-image" />
+<Image src={img__frente__white_v02} alt="" widths={[500, 800, 1080, img__frente__white_v02.width]} sizes="(max-width: 991px) 100vw, 50vw" class="hero-deco-desktop" />
+<img src="/images/pages/services/frente_-white_v02.svg" width="300" height="56" alt="" class="hero-deco-mobile" /></div>
+<div class="general-section">
+<div class="container w-container">
+<div class="w-dyn-list">
+<div role="list" class="services-grid w-dyn-items">
+<div role="listitem" class="w-dyn-item">
+<a href="/services/dental-radiography-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_dental-radiography.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Dental Radiography</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/digital-radiology-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_radiology.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Digital Radiology</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/ear-surgery-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_surgery-ear.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Ear Surgery</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/electrocardiogram-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_electrocardiogram.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Electrocardiogram</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/emrgency-care-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_emergency-scheduled-c-sections.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Emergency Care</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/grooming-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_grooming.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Grooming &amp; Bath</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/heartworm-testing-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/634090f5e0010b4bc6917ae9_icon-service_heartworm-20-1-.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Heartworm Testing</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/pet-dental-cleanings-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_dental-cleaning.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet Dental Cleanings</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/pet-diagnostic-lab-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_laboratory.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet Diagnostic Lab</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/pet-examinations-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_pet-examinations.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet Examinations</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/pet-oral-surgery-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_dental.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet Oral Surgery</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/amputation-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/635a9a8bb086544e9d21b56b_icon-service_orthopedics.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet&#x27;s Leg Amputation</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/pet-internal-surgery-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_surgery.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet Soft Tissue Surgery</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/pet-tooth-extractions-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_teeth-extractions.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet Tooth Extractions</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/pet-vaccinations-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_vaccinations.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Pet Vaccinations</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/spay-neuter-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/icon-service_spay-neuter.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Spay &amp; Neuter</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div>
+<div role="listitem" class="w-dyn-item">
+<a href="/services/vet-ultrasounds-near-me" class="service-link-block w-inline-block">
+<div class="service-link-icon-wrapper">
+<img src="/images/pages/services/633afc05dd2ee9700ce12ef2_icon-service_ultrasounds.svg" alt="" class="graphic-icon service-link-icon" /></div>
+<h1 class="service-link-heading">Vet Ultrasounds</h1>
+<div class="button button-color service-link-button">Learn More</div></a></div></div></div></div></div>
+<CtaSection />
+<LocationSection />
 </BaseLayout>

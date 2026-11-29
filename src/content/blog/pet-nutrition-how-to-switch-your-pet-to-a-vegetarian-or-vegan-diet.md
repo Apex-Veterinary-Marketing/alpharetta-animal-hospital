@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition: How to Switch Your Pet to a Vegetarian or Vegan Diet"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-10-18"
 createdOn: "2023-09-27T18:47:11.122Z"
 titleTag: "Pet Nutrition at Alpharetta Animal Hospital: Switching to a Vegetarian or Vegan Diet"

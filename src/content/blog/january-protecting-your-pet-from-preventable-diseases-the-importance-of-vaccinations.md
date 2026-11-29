@@ -1,5 +1,6 @@
 ---
 name: "Protecting Your Pet from Preventable Diseases: The Importance of Vaccinations"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-01-10"
 createdOn: "2023-09-27T18:47:05.518Z"
 titleTag: "Protect Your Pet's Health with Vaccinations at Alpharetta Animal Hospital"

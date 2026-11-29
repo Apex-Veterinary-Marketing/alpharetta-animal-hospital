@@ -1,5 +1,6 @@
 ---
 name: "What to Expect From Safe Pet Dental Surgery"
+publishedLabel: "December 17, 2025"
 pubDate: "2025-12-17"
 createdOn: "2025-12-17T11:06:30.292Z"
 titleTag: "What to Expect From Safe Pet Dental Surgery"

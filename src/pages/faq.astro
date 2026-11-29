@@ -1,0 +1,68 @@
+---
+// /faq — converted from the live Webflow page by webflow-migrations/_tools/build_page_full.py;
+// markup, ids and class names are Webflow's (styled by styles/site.css). SEO title and description are the live ones.
+import LocationSection from "../components/LocationSection.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import CtaSection from "../components/CtaSection.astro";
+import img_template_main_cover_image from "../assets/site/template-main-cover-image.jpg";
+import img__frente__white_v02 from "../assets/pages/faq/_frente_-white_v02.png";
+---
+
+<BaseLayout title={"FAQ | Alpharetta Animal Hospital"} titleTemplate="full" description={"We deliver answers to your most common questions about pet vaccinations and general veterinary care. Read more about Alpharetta Animal Hospital’s frequently asked questions for expert insights"} breadcrumb={"Frequently Asked Questions"}>
+<div class="page-header">
+<div class="container w-container">
+<div class="page-header-content">
+<h1 class="display-1">Frequently Asked Questions</h1></div></div>
+<div class="page-header-overlay"></div>
+<Image src={img_template_main_cover_image} alt="" widths={[800, 1280, 1920]} sizes="(max-width: 1920px) 100vw, 1920px" class="page-header-background-image" />
+<Image src={img__frente__white_v02} alt="" widths={[500, 800, 1080, img__frente__white_v02.width]} sizes="(max-width: 991px) 100vw, 50vw" class="hero-deco-desktop" />
+<img src="/images/pages/faq/frente_-white_v02.svg" width="300" height="56" alt="" class="hero-deco-mobile" /></div>
+<div class="general-section">
+<div class="container w-container">
+<div class="grid-1">
+<div class="accordion-trigger">
+<div class="accordion-header">
+<h2 class="accordion-title">Question<br /></h2>
+<div class="accordion-icon w-icon-dropdown-toggle"></div></div>
+<div class="accordion-content">
+<div class="w-richtext">
+<p>Answer<br /></p></div></div></div>
+<div class="accordion-trigger">
+<div class="accordion-header">
+<h2 class="accordion-title">Question<br /></h2>
+<div class="accordion-icon w-icon-dropdown-toggle"></div></div>
+<div class="accordion-content">
+<div class="w-richtext">
+<p>Answer<br /></p></div></div></div>
+<div class="accordion-trigger">
+<div class="accordion-header">
+<h2 class="accordion-title">Question<br /></h2>
+<div class="accordion-icon w-icon-dropdown-toggle"></div></div>
+<div class="accordion-content">
+<div class="w-richtext">
+<p>Answer<br /></p></div></div></div>
+<div class="accordion-trigger">
+<div class="accordion-header">
+<h2 class="accordion-title">Question<br /></h2>
+<div class="accordion-icon w-icon-dropdown-toggle"></div></div>
+<div class="accordion-content">
+<div class="w-richtext">
+<p>Answer<br /></p></div></div></div>
+<div class="accordion-trigger">
+<div class="accordion-header">
+<h2 class="accordion-title">Question<br /></h2>
+<div class="accordion-icon w-icon-dropdown-toggle"></div></div>
+<div class="accordion-content">
+<div class="w-richtext">
+<p>Answer<br /></p></div></div></div>
+<div class="accordion-trigger">
+<div class="accordion-header">
+<h2 class="accordion-title">Question<br /></h2>
+<div class="accordion-icon w-icon-dropdown-toggle"></div></div>
+<div class="accordion-content">
+<div class="w-richtext">
+<p>Answer<br /></p></div></div></div></div></div></div>
+<CtaSection />
+<LocationSection />
+</BaseLayout>

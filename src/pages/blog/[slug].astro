@@ -53,33 +53,26 @@ const graph = [
 >
   <div class="general-section">
     <div class="container w-container">
-      <TitleTag class="text-center as-h1">{post.data.name}</TitleTag>
+      <TitleTag class:list={["text-center blog", { "as-h1": TitleTag === "h2" }]}>{post.data.name}</TitleTag>
       <div class="post-metadata-wrapper" data-reveal data-reveal-tablet>
-        {/* Five Mile: the live template shows only the date (no author block) when a post has no author. */}
-        {byline && (
-          <Fragment>
-            <div class="author-wrapper">
-              <div class="author-text-block">
-                <div class="written-by">Written by</div>
-                {author ? <a href={`/doctors/${author.id}`} class="author">{byline}</a> : <span class="author">{byline}</span>}
-              </div>
-            </div>
-            <div class="meta-divider"></div>
-          </Fragment>
-        )}
-        <div class="post-date"><div class:list={[{ "w-dyn-bind-empty": post.data.monthLabel === "" }]}>{post.data.monthLabel ?? formatPostDate(post.data.pubDate)}</div></div>
+        {/* Alpharetta: the live template always renders the author block; it is empty when a post has no author. */}
+        <div class="author-wrapper">
+          <div class="author-text-block">
+            <div class="written-by">{byline ? "Written by" : ""}</div>
+            {author ? <a href={`/doctors/${author.id}`} class="author">{byline}</a> : <span class="author">{byline ?? ""}</span>}
+          </div>
+        </div>
+        <div class="post-date"><div class:list={[{ "w-dyn-bind-empty": post.data.monthLabel === "" }]}>{post.data.publishedLabel ?? post.data.monthLabel ?? formatPostDate(post.data.pubDate)}</div></div>
       </div>
     </div>
   </div>
 
   {/* Webflow renders this section even when the post has no thumbnail (the empty image is hidden). */}
   <div class="general-section">
-    <div class="container blog-img w-container">
-      <div class="blog-img-mask-2">
-        {post.data.postThumbnail
-          ? <Image src={post.data.postThumbnail} alt={post.data.thumbnailAlt ?? ""} widths={[600, 1000, post.data.postThumbnail.width]} sizes="(max-width: 991px) 100vw, 940px" class="blog-main-image-2" loading="eager" />
-          : <img alt="" loading="lazy" class="blog-main-image-2 w-dyn-bind-empty" />}
-      </div>
+    <div class="container w-container">
+      {post.data.postThumbnail
+        ? <Image src={post.data.postThumbnail} alt={post.data.thumbnailAlt ?? ""} widths={[500, 800, 1080, 1600, post.data.postThumbnail.width].filter((w) => w <= post.data.postThumbnail!.width)} sizes="(max-width: 1279px) 87vw, 1100px" class="blog-main-image" loading="eager" />
+        : <img alt="" loading="lazy" class="blog-main-image w-dyn-bind-empty" />}
     </div>
   </div>
 

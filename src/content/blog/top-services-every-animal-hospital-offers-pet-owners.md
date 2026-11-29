@@ -1,5 +1,6 @@
 ---
 name: "Top Services Every Animal Hospital Offers Pet Owners"
+publishedLabel: "July 15, 2026"
 pubDate: "2026-07-15"
 createdOn: "2026-07-15T18:27:58.290Z"
 titleTag: "Top Services Every Animal Hospital Offers Pet Owners | Alpha"

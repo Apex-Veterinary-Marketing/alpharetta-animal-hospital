@@ -1,5 +1,6 @@
 ---
 name: "Pet Behavior: How to Prevent and Stop Destructive Behavior in Dogs"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-08-07"
 createdOn: "2023-09-27T18:47:02.191Z"
 titleTag: "Stop Destructive Behavior in Dogs with Alpharetta Animal Hospital: Get Expert Help Today!"

@@ -1,5 +1,6 @@
 ---
 name: "How an Animal Hospital Protects Your Pet From October Hazards"
+publishedLabel: "October 7, 2026"
 pubDate: "2026-10-07"
 createdOn: "2026-10-07T16:05:57.412Z"
 titleTag: "How an Animal Hospital Protects Your Pet From October Hazard"

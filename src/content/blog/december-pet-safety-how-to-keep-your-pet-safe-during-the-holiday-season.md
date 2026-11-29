@@ -1,5 +1,6 @@
 ---
 name: "Pet Safety: How to Keep Your Pet Safe During the Holiday Season"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-12-20"
 createdOn: "2023-09-27T18:47:03.026Z"
 titleTag: "Pet Safety During Holidays: Tips from Alpharetta Animal Hospital"

@@ -1,5 +1,6 @@
 ---
 name: "Inside Pet Ultrasounds: Diagnostic Imaging at Our Alpharetta Vet Hospital"
+publishedLabel: "December 2, 2025"
 pubDate: "2025-11-19"
 createdOn: "2025-11-19T11:05:50.251Z"
 titleTag: "Inside Pet Ultrasounds: Diagnostic Imaging at Our Alpharetta Vet Hospital"

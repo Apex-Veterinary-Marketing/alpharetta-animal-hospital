@@ -1,5 +1,6 @@
 ---
 name: "How to Keep Pets Cool With Help From Your Animal Hospital"
+publishedLabel: "June 17, 2026"
 pubDate: "2026-06-17"
 createdOn: "2026-06-17T16:06:27.940Z"
 titleTag: "How to Keep Pets Cool With Help From Your Animal Hospital | "

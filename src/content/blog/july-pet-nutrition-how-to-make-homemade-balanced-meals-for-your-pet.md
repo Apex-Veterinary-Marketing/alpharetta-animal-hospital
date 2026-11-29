@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition: How to Make Homemade, Balanced Meals for Your Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-07-17"
 createdOn: "2023-09-27T18:47:06.344Z"
 titleTag: "Pet Nutrition: Balancing Your Pet's Homemade Meals - Visit Alpharetta Animal Hospital at 80 Milton Avenue Alpharetta, GA 30009"

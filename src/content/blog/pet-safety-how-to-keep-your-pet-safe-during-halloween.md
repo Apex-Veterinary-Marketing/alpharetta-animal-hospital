@@ -1,5 +1,6 @@
 ---
 name: "Pet Safety: How to Keep Your Pet Safe During Halloween"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-10-11"
 createdOn: "2023-09-27T18:47:11.262Z"
 titleTag: "Pet Safety During Halloween: Tips from Alpharetta Animal Hospital"

@@ -1,5 +1,6 @@
 ---
 name: "The Benefits of Pet Physical Therapy: How it Can Help With Recovery and Injury Prevention"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-09-06"
 createdOn: "2023-09-27T18:47:12.593Z"
 titleTag: "Pet Physical Therapy: Improving Mobility & Preventing Injury at Alpharetta Animal Hospital"

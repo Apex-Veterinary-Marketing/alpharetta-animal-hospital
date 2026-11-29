@@ -1,5 +1,6 @@
 ---
 name: "Winter Pet Safety Tips for Alpharetta Families"
+publishedLabel: "January 28, 2026"
 pubDate: "2026-01-28"
 createdOn: "2026-01-28T11:23:59.702Z"
 titleTag: "Winter Pet Safety Tips for Alpharetta Families"

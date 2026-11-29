@@ -1,5 +1,6 @@
 ---
 name: "What Sets Top Animal Hospitals Apart for Pet Care"
+publishedLabel: "July 31, 2026"
 pubDate: "2026-07-31"
 createdOn: "2026-07-31T16:10:36.651Z"
 titleTag: "What Sets Top Animal Hospitals Apart for Pet Care | Alpharet"

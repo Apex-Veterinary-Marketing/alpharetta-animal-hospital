@@ -1,5 +1,6 @@
 ---
 name: "Why Early Dental Care Is Vital for Pets’ Overall Health"
+publishedLabel: "January 7, 2026"
 pubDate: "2026-01-07"
 createdOn: "2026-01-07T11:05:21.706Z"
 titleTag: "Why Early Dental Care Is Vital for Pets’ Overall Health"

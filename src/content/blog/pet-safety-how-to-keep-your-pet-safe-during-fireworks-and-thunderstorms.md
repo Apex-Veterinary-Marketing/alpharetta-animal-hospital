@@ -1,5 +1,6 @@
 ---
 name: "Pet Safety: How to Keep Your Pet Safe During Fireworks and Thunderstorms"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-07-21"
 createdOn: "2023-07-21T14:28:05.946Z"
 titleTag: "Pet Safety during Fireworks & Thunderstorms: Alpharetta Animal Hospital’s Guide to Keeping Your Pet Safe"

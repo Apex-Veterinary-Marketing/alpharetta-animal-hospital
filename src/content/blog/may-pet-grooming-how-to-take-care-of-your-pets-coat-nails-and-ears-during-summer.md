@@ -1,5 +1,6 @@
 ---
 name: "Pet Grooming: How to Take Care of Your Pet's Coat, Nails, and Ears During Summer"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-05-08"
 createdOn: "2023-09-27T18:47:09.777Z"
 titleTag: "Summer Pet Grooming Tips from Alpharetta Animal Hospital - Keep Your Furry Friend Looking & Feeling Their Best"

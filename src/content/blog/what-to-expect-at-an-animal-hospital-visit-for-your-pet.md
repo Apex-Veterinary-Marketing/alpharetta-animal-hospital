@@ -1,5 +1,6 @@
 ---
 name: "What To Expect At An Animal Hospital Visit For Your Pet"
+publishedLabel: "September 23, 2026"
 pubDate: "2026-09-23"
 createdOn: "2026-09-23T16:05:03.651Z"
 titleTag: "What To Expect At An Animal Hospital Visit For Your Pet | Al"

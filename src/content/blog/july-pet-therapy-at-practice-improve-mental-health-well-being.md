@@ -1,5 +1,6 @@
 ---
 name: "Pet Therapy at Alpharetta Animal Hospital: Improve Mental Health & Well-Being"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-07-24"
 createdOn: "2023-09-27T18:47:06.120Z"
 titleTag: "Pet Therapy at Alpharetta Animal Hospital: Improve Mental Health & Well-Being"

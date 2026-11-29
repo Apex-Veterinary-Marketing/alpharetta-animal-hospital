@@ -1,5 +1,6 @@
 ---
 name: "The Importance of Pet Grief Support: How to Cope With the Loss of a Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-12-06"
 createdOn: "2023-09-27T18:47:03.357Z"
 titleTag: "Coping with Pet Loss: Alpharetta Animal Hospital's Support for Grieving Pet Owners"

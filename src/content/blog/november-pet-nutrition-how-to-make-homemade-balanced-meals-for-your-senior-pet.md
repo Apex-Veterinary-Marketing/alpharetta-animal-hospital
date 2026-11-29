@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition: How to Make Homemade, Balanced Meals for Your Senior Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-11-15"
 createdOn: "2023-09-27T18:47:09.800Z"
 titleTag: "Pet Nutrition for Senior Pets: Homemade Meal Basics"

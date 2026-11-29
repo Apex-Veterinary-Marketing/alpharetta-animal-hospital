@@ -1,5 +1,6 @@
 ---
 name: "Why Annual Heartworm Testing Matters for Alpharetta Pets"
+publishedLabel: "December 3, 2025"
 pubDate: "2025-12-03"
 createdOn: "2025-12-03T11:06:03.512Z"
 titleTag: "Why Annual Heartworm Testing Matters for Alpharetta Pets"

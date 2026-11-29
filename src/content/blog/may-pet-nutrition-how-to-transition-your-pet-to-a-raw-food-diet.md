@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition: How to Transition Your Pet to a Raw Food Diet"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-05-01"
 createdOn: "2023-09-27T18:47:10.038Z"
 titleTag: "Raw Food Diet for Pets: Benefits and Transition Tips at Alpharetta Animal Hospital"

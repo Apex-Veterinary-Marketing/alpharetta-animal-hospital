@@ -1,5 +1,6 @@
 ---
 name: "How to Have an Enjoyable and Safe Car Trip With Your Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-06-20"
 createdOn: "2023-06-20T22:57:55.594Z"
 titleTag: "How to Have an Enjoyable and Safe Car Trip With Your Pet"

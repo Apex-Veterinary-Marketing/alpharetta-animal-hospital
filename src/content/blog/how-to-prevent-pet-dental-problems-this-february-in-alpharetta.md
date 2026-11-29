@@ -1,5 +1,6 @@
 ---
 name: "How to Prevent Pet Dental Problems This February in Alpharetta"
+publishedLabel: "February 11, 2026"
 pubDate: "2026-02-11"
 createdOn: "2026-02-11T11:04:16.960Z"
 titleTag: "How to Prevent Pet Dental Problems This February in Alpharetta"

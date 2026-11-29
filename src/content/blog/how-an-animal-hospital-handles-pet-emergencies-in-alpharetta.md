@@ -1,5 +1,6 @@
 ---
 name: "How an Animal Hospital Handles Pet Emergencies in Alpharetta"
+publishedLabel: "July 15, 2026"
 pubDate: "2026-07-15"
 createdOn: "2026-07-15T17:55:22.335Z"
 titleTag: "How an Animal Hospital Handles Pet Emergencies in Alpharetta"

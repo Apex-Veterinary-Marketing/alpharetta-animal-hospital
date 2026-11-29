@@ -1,5 +1,6 @@
 ---
 name: "What to Expect From In-House Pet Diagnostics"
+publishedLabel: "September 25, 2025"
 pubDate: "2025-09-17"
 createdOn: "2025-09-17T10:05:53.883Z"
 titleTag: "What to Expect From In-House Pet Diagnostics"

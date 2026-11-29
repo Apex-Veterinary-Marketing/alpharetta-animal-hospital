@@ -1,5 +1,6 @@
 ---
 name: "How an Animal Hospital Supports Your Pet’s Wellness Year-Round"
+publishedLabel: "September 9, 2026"
 pubDate: "2026-09-09"
 createdOn: "2026-09-09T16:05:51.292Z"
 titleTag: "How an Animal Hospital Supports Your Pet’s Wellness Year-Rou"

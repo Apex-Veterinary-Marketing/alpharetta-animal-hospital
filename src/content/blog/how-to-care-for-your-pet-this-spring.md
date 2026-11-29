@@ -1,5 +1,6 @@
 ---
 name: "How to Care for Your Pet This Spring"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-02-24"
 createdOn: "2023-02-24T21:23:00.969Z"
 titleTag: "How to Care for Your Pet This Spring"

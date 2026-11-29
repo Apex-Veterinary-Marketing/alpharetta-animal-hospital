@@ -1,5 +1,6 @@
 ---
 name: "Managing Pet Allergies in Alpharetta: Early Signs and Relief Tips"
+publishedLabel: "July 15, 2026"
 pubDate: "2026-02-25"
 createdOn: "2026-02-25T11:02:51.232Z"
 titleTag: "Managing Pet Allergies in Alpharetta: Early Signs and Relief Tips"

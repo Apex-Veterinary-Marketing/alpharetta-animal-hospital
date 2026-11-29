@@ -1,0 +1,27 @@
+---
+// /alpharetta-animal-hospital-pet-boarding-instructions-consent-form — converted from the live Webflow page by webflow-migrations/_tools/build_page_full.py;
+// markup, ids and class names are Webflow's (styled by styles/site.css). SEO title and description are the live ones.
+import LocationSection from "../components/LocationSection.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import CtaSection from "../components/CtaSection.astro";
+import img_template_main_cover_image from "../assets/site/template-main-cover-image.jpg";
+import img__frente__white_v02 from "../assets/pages/alpharetta-animal-hospital-pet-boarding-instructions-consent-form/_frente_-white_v02.png";
+---
+
+<BaseLayout title={"Alpharetta Animal Hospital-Pet Boarding Instructions & Consent Form"} titleTemplate="full" description={"Access essential forms at Alpharetta Animal Hospital in Alpharetta, GA, including pet health applications, surgery releases, and boarding consents. Simplify your visit by completing forms for thyroid, osteochondrosis, adoption, sedation, and more."} breadcrumb={"Pet Boarding Instructions & Consent Form"}>
+<div class="page-header">
+<div class="container w-container">
+<div class="page-header-content">
+<h1 class="display-1 app">Pet Boarding Instructions &amp; Consent Form</h1></div></div>
+<div class="page-header-overlay"></div>
+<Image src={img_template_main_cover_image} alt="" widths={[800, 1280, 1920]} sizes="(max-width: 1920px) 100vw, 1920px" class="page-header-background-image" />
+<Image src={img__frente__white_v02} alt="" widths={[500, 800, 1080, img__frente__white_v02.width]} sizes="(max-width: 991px) 100vw, 50vw" class="hero-deco-desktop" />
+<img src="/images/pages/alpharetta-animal-hospital-pet-boarding-instructions-consent-form/frente_-white_v02.svg" width="300" height="56" alt="" class="hero-deco-mobile" /></div>
+<div class="general-section form">
+<div class="container w-container">
+<div class="w-embed w-iframe w-script"><iframe src="//onboarding.apexveterinarymarketing.com/gfembed/?f=127" width="100%" height="780" frameborder="0" class="gfiframe"></iframe>
+<script is:inline src="//onboarding.apexveterinarymarketing.com/wp-content/plugins/gravity-forms-iframe-develop/assets/scripts/gfembed.min.js" type="text/javascript"></script></div></div></div>
+<CtaSection />
+<LocationSection />
+</BaseLayout>

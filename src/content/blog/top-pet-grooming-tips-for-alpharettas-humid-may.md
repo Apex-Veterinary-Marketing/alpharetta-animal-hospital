@@ -1,5 +1,6 @@
 ---
 name: "Top Pet Grooming Tips for Alpharetta’s Humid May"
+publishedLabel: "May 27, 2026"
 pubDate: "2026-05-27"
 createdOn: "2026-05-27T16:26:11.967Z"
 titleTag: "Top Pet Grooming Tips for Alpharetta’s Humid May | Alpharett"

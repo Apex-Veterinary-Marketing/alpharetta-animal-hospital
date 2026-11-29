@@ -1,5 +1,6 @@
 ---
 name: "How an Animal Hospital Supports Healthy Pets Year-Round"
+publishedLabel: "October 28, 2026"
 pubDate: "2026-10-28"
 createdOn: "2026-10-29T01:42:06.713Z"
 titleTag: "How an Animal Hospital Supports Healthy Pets Year-Round | Al"

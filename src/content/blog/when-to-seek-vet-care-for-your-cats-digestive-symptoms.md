@@ -1,5 +1,6 @@
 ---
 name: "When to Seek Vet Care for Your Cat’s Digestive Symptoms"
+publishedLabel: "September 2, 2026"
 pubDate: "2026-09-02"
 createdOn: "2026-09-02T16:05:17.597Z"
 titleTag: "When to Seek Vet Care for Your Cat’s Digestive Symptoms | Al"

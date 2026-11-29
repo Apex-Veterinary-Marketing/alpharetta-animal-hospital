@@ -1,5 +1,6 @@
 ---
 name: "Pet Traveling: How to Prepare Your Pet for a Long Trip"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-07-21"
 createdOn: "2023-07-21T14:31:25.544Z"
 titleTag: "Pet Travel: Tips & Tricks for Safe & Comfortable Journeys"

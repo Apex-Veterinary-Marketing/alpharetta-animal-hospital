@@ -1,0 +1,42 @@
+---
+// /contact-us — converted from the live Webflow page by webflow-migrations/_tools/build_page_full.py;
+// markup, ids and class names are Webflow's (styled by styles/site.css). SEO title and description are the live ones.
+import LocationSection from "../components/LocationSection.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import CtaSection from "../components/CtaSection.astro";
+import img_template_main_cover_image from "../assets/site/template-main-cover-image.jpg";
+import img__frente__white_v02 from "../assets/pages/contact-us/_frente_-white_v02.png";
+import img_contact_dog1 from "../assets/pages/contact-us/contact-dog1.jpg";
+import img_contact_dog2 from "../assets/pages/contact-us/contact-dog2.jpeg";
+---
+
+<BaseLayout title={"Contact Us I Alpharetta Animal Hospital"} titleTemplate="full" description={"We provide exceptional veterinary care services at Alpharetta Animal Hospital in Alpharetta, GA. Call or visit us today for compassionate, expert care for your pets!"} breadcrumb={"Contact Us"}>
+<div class="page-header">
+<div class="container w-container">
+<div class="page-header-content">
+<h1 class="display-1">Contact Us</h1></div></div>
+<div class="page-header-overlay"></div>
+<Image src={img_template_main_cover_image} alt="" widths={[800, 1280, 1920]} sizes="(max-width: 1920px) 100vw, 1920px" class="page-header-background-image" />
+<Image src={img__frente__white_v02} alt="" widths={[500, 800, 1080, img__frente__white_v02.width]} sizes="(max-width: 991px) 100vw, 50vw" class="hero-deco-desktop" />
+<img src="/images/pages/contact-us/frente_-white_v02.svg" width="300" height="56" alt="" class="hero-deco-mobile" /></div>
+<div class="general-section">
+<div class="container w-container">
+<div class="contact-wrapper">
+<div class="contact-grid">
+<div id="w-node-b879b702-e66e-a3e9-7502-2443d2416264-aa42ffc2">
+<Image src={img_contact_dog1} alt="" width={380} height={440} class="contact-image" /></div>
+<div id="w-node-_949ac912-66db-3af2-4f7f-6c22aeb9fcb6-aa42ffc2" class="contact-box-content">
+<a href="/general-information-request" class="button button-medium w-button">General Information Request</a></div>
+<div id="w-node-eddae520-f452-ffb3-6f93-85807007159e-aa42ffc2">
+<Image src={img_contact_dog2} alt="" width={328} height={415} class="contact-image" /></div></div></div></div></div>
+<div class="general-section">
+<div class="container w-container">
+<h2 class="display-2 text-center">Patient Forms</h2>
+<div class="grid-4 patient-form-grid">
+<div id="w-node-_263eb6cf-e2da-6797-d558-ad0b24804030-2480402b"></div>
+<a href="#" class="button button-medium patient-form-button w-button">New Client <span class="patient-form-button-span">Form</span></a>
+<a href="#" class="button button-medium patient-form-button w-button">Additional Pet <span class="patient-form-button-span">Form</span></a></div></div></div>
+<CtaSection />
+<LocationSection />
+</BaseLayout>

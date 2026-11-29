@@ -1,5 +1,6 @@
 ---
 name: "The Role of Exercise in Pet Health: How to Keep Your Pet Active and Fit"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-04-03"
 createdOn: "2023-09-27T18:47:01.525Z"
 titleTag: "Exercise for Pet Health: Keeping Your Pet Active & Fit at Alpharetta Animal Hospital"

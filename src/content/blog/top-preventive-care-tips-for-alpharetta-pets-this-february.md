@@ -1,5 +1,6 @@
 ---
 name: "Top Preventive Care Tips for Alpharetta Pets This February"
+publishedLabel: "February 4, 2026"
 pubDate: "2026-02-04"
 createdOn: "2026-02-04T11:04:43.535Z"
 titleTag: "Top Preventive Care Tips for Alpharetta Pets This February"

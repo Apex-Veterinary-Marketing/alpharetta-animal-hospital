@@ -1,5 +1,6 @@
 ---
 name: "April Wellness Checks: Ensuring Pet Health in Alpharetta"
+publishedLabel: "April 1, 2026"
 pubDate: "2026-04-01"
 createdOn: "2026-04-01T10:04:49.060Z"
 titleTag: "April Wellness Checks: Ensuring Pet Health in Alpharetta"

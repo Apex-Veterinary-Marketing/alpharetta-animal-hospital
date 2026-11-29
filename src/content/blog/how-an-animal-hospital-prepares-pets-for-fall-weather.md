@@ -1,5 +1,6 @@
 ---
 name: "How an Animal Hospital Prepares Pets for Fall Weather"
+publishedLabel: "September 16, 2026"
 pubDate: "2026-09-16"
 createdOn: "2026-09-16T16:05:59.544Z"
 titleTag: "How an Animal Hospital Prepares Pets for Fall Weather | Alph"

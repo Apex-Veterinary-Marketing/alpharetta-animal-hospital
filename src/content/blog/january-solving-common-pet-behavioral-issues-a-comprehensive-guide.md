@@ -1,5 +1,6 @@
 ---
 name: "Solving Common Pet Behavioral Issues: A Comprehensive Guide"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-01-03"
 createdOn: "2023-09-27T18:47:05.715Z"
 titleTag: "Solving Common Pet Behavioral Issues at Alpharetta Animal Hospital: A Comprehensive Guide"

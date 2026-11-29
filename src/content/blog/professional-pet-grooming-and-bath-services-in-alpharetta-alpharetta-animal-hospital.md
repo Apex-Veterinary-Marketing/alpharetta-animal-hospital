@@ -1,5 +1,6 @@
 ---
 name: "Professional Pet Grooming and Bath Services in Alpharetta | Alpharetta Animal Hospital"
+publishedLabel: "May 13, 2025"
 pubDate: "2025-05-07"
 createdOn: "2025-05-06T18:06:12.373Z"
 titleTag: "Professional Pet Grooming and Bath Services in Alpharetta | Alpharetta Animal Hospital"

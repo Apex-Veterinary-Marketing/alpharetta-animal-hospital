@@ -1,5 +1,6 @@
 ---
 name: "Recognizing Digestive Problems in Dogs and Cats"
+publishedLabel: "January 14, 2026"
 pubDate: "2026-01-14"
 createdOn: "2026-01-14T11:06:19.958Z"
 titleTag: "Recognizing Digestive Problems in Dogs and Cats"

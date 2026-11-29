@@ -1,5 +1,6 @@
 ---
 name: "How Animal Hospitals Protect Pets From Parasites in Summer"
+publishedLabel: "August 19, 2026"
 pubDate: "2026-08-19"
 createdOn: "2026-08-19T16:06:11.763Z"
 titleTag: "How Animal Hospitals Protect Pets From Parasites in Summer |"

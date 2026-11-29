@@ -1,5 +1,6 @@
 ---
 name: "Summer Pet Safety: How to Keep Your Pet Cool and Hydrated During the Summer Months"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-06-19"
 createdOn: "2023-09-27T18:47:07.038Z"
 titleTag: "Summer Pet Safety: Keep Your Pet Cool & Hydrated - Alpharetta Animal Hospital Tips"

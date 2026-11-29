@@ -1,5 +1,6 @@
 ---
 name: "Why Choose a Full-Service Animal Hospital for Your Pet"
+publishedLabel: "July 22, 2026"
 pubDate: "2026-07-22"
 createdOn: "2026-07-22T16:08:20.094Z"
 titleTag: "Why Choose a Full-Service Animal Hospital for Your Pet | Alp"

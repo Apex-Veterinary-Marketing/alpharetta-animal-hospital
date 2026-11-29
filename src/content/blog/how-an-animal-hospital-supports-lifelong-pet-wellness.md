@@ -1,5 +1,6 @@
 ---
 name: "How an Animal Hospital Supports Lifelong Pet Wellness"
+publishedLabel: "July 8, 2026"
 pubDate: "2026-07-08"
 createdOn: "2026-07-08T16:07:16.088Z"
 titleTag: "How an Animal Hospital Supports Lifelong Pet Wellness | Alph"

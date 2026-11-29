@@ -1,5 +1,6 @@
 ---
 name: "How Cold Weather Affects Pet Health in Alpharetta"
+publishedLabel: "February 18, 2026"
 pubDate: "2026-02-18"
 createdOn: "2026-02-18T11:04:22.548Z"
 titleTag: "How Cold Weather Affects Pet Health in Alpharetta"

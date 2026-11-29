@@ -1,5 +1,6 @@
 ---
 name: "Hair Loss in Pets Dogs and Cats: A Comprehensive Guide for Pet Parents"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-05-19"
 createdOn: "2023-05-19T21:56:45.231Z"
 titleTag: "Hair Loss in Pets Dogs and Cats: A Comprehensive Guide for Pet Parents"

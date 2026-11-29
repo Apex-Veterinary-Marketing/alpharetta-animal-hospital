@@ -1,5 +1,6 @@
 ---
 name: "Heartworm Prevention for Dogs and Cats in Alpharetta"
+publishedLabel: "May 13, 2026"
 pubDate: "2026-05-13"
 createdOn: "2026-05-13T10:06:52.066Z"
 titleTag: "Heartworm Prevention for Dogs and Cats in Alpharetta | Alpha"

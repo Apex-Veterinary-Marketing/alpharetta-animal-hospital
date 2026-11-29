@@ -1,5 +1,6 @@
 ---
 name: "Spring Allergies in Alpharetta Pets: Prevention and Relief Tips"
+publishedLabel: "April 15, 2026"
 pubDate: "2026-04-15"
 createdOn: "2026-04-15T10:04:36.786Z"
 titleTag: "Spring Allergies in Alpharetta Pets: Prevention and Relief T"
@@ -36,6 +37,6 @@ thumbnailAlt: "Spring Allergies in Alpharetta Pets: Prevention and Relief Tips"
 <h2 id="keeping-your-alpharetta-pet-comfortable-this-spring">Keeping Your Alpharetta Pet Comfortable This Spring</h2>
 <p>Spring should be a season of joy and adventure for you and your pet, not a time of constant itching and discomfort. By recognizing the signs of allergies, taking preventive steps, and seeking professional veterinary care when needed, you can help your dog or cat thrive even as pollen fills the air in Alpharetta and surrounding communities. At Alpharetta Animal Hospital, our veterinarians are dedicated to providing compassionate, high-quality care for pets affected by seasonal allergies.</p>
 <p>If you suspect your pet is struggling with allergies or want to learn more about allergy prevention, schedule an appointment with our team today. We are here to partner with you in every season, offering comprehensive <a href="https://alpharettaanimalhospital.com/services/pet-examinations-near-me">wellness examinations</a>, <a href="https://alpharettaanimalhospital.com/services/grooming-near-me">grooming and bathing services</a>, and personalized treatment plans designed for your pet’s unique needs. When searching for a veterinarian near me, look no further than our experienced veterinary team conveniently located at <a href="https://www.google.com/maps/search/?api=1&amp;query=80+Milton+Avenue%2C+Alpharetta%2C+GA+30009%2C+Alpharetta+Animal+Hospital">80 Milton Avenue, Alpharetta, GA 30009</a>.</p>
-<p>For questions or to schedule your pet’s next visit, call <a href="tel:+7703434121">(770) 475-7613</a> or visit our website at alpharettaanimalhospital.com. Together, let’s make spring a comfortable and healthy season for your cherished companion.</p>
+<p>For questions or to schedule your pet’s next visit, call <a href="tel:+17703434121">(770) 475-7613</a> or visit our website at alpharettaanimalhospital.com. Together, let’s make spring a comfortable and healthy season for your cherished companion.</p>
 <p><em>This blog is intended for informational purposes only and should not replace professional veterinary advice. Always consult with your veterinarian for specific concerns or before starting any new treatment for your pet.</em></p>
 

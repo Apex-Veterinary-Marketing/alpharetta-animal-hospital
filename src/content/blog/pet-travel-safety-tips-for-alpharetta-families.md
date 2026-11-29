@@ -1,5 +1,6 @@
 ---
 name: "Pet Travel Safety Tips for Alpharetta Families"
+publishedLabel: "May 6, 2026"
 pubDate: "2026-05-06"
 createdOn: "2026-05-06T10:04:42.785Z"
 titleTag: "Pet Travel Safety Tips for Alpharetta Families | Alpharetta "

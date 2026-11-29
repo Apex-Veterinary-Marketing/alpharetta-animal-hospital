@@ -1,5 +1,6 @@
 ---
 name: "Pet Behavior: Understanding and Managing Compulsive Disorders in Dogs"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-11-22"
 createdOn: "2023-09-27T18:47:09.747Z"
 titleTag: "Managing Compulsive Disorders in Dogs: Helping Your Pet at Alpharetta Animal Hospital, 80 Milton Avenue Alpharetta, GA 30009"

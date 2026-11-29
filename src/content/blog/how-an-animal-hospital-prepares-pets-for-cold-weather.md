@@ -1,5 +1,6 @@
 ---
 name: "How an Animal Hospital Prepares Pets for Cold Weather"
+publishedLabel: "November 4, 2026"
 pubDate: "2026-11-04"
 createdOn: "2026-11-04T17:06:10.733Z"
 titleTag: "How an Animal Hospital Prepares Pets for Cold Weather | Alph"

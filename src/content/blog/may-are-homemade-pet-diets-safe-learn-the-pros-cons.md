@@ -1,5 +1,6 @@
 ---
 name: "Are Homemade Pet Diets Safe? Learn the Pros & Cons"
+publishedLabel: "May 21, 2025"
 pubDate: "2025-05-21"
 createdOn: "2025-03-07T07:35:19.843Z"
 titleTag: "Are Homemade Pet Diets Safe? Learn the Pros & Cons"

@@ -1,5 +1,6 @@
 ---
 name: "Dental Health for Pets: Why March Is Ideal for Cleanings"
+publishedLabel: "March 18, 2026"
 pubDate: "2026-03-18"
 createdOn: "2026-03-18T10:03:48.911Z"
 titleTag: "Dental Health for Pets: Why March Is Ideal for Cleanings"
@@ -36,6 +37,6 @@ thumbnailAlt: "Dental Health for Pets: Why March Is Ideal for Cleanings"
 <p>Our dental services are accessible, comprehensive, and delivered with your pet’s comfort in mind. Whether you need a routine cleaning, dental x-rays, or more advanced oral surgery, we are here to help your pet achieve optimal health.</p>
 <h2 id="take-the-next-step-for-your-pets-dental-health">Take the Next Step for Your Pet’s Dental Health</h2>
 <p>Your pet’s dental health is a crucial part of their overall wellbeing, and March is the perfect time to take action. Scheduling a dental checkup at Alpharetta Animal Hospital ensures your furry companion receives the expert care they deserve in a welcoming, supportive environment. Our veterinarians are ready to answer your questions, provide personalized recommendations, and deliver gentle, effective dental treatments.</p>
-<p>If you are ready to give your pet a fresh start this spring, contact us at <a href="tel:+7703434121">(770) 475-7613</a> or visit us at <a href="https://www.google.com/maps/search/?api=1&amp;query=80+Milton+Avenue%2C+Alpharetta%2C+GA+30009%2C+Alpharetta+Animal+Hospital">80 Milton Avenue, Alpharetta, GA 30009</a> to schedule an appointment. Explore our <a href="https://alpharettaanimalhospital.com/services/pet-dental-cleanings-near-me">pet dental cleaning services</a> to learn more about how we can help your pet enjoy a healthier smile. Your pet’s comfort and health are always our top priority, and we look forward to partnering with you for many happy, healthy years together.</p>
+<p>If you are ready to give your pet a fresh start this spring, contact us at <a href="tel:+17703434121">(770) 475-7613</a> or visit us at <a href="https://www.google.com/maps/search/?api=1&amp;query=80+Milton+Avenue%2C+Alpharetta%2C+GA+30009%2C+Alpharetta+Animal+Hospital">80 Milton Avenue, Alpharetta, GA 30009</a> to schedule an appointment. Explore our <a href="https://alpharettaanimalhospital.com/services/pet-dental-cleanings-near-me">pet dental cleaning services</a> to learn more about how we can help your pet enjoy a healthier smile. Your pet’s comfort and health are always our top priority, and we look forward to partnering with you for many happy, healthy years together.</p>
 <p><em>This blog is intended for educational purposes only and is not a substitute for professional veterinary advice. Always consult our veterinarians for concerns about your pet’s health or before beginning any new treatment or care routine.</em></p>
 

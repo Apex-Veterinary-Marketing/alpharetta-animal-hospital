@@ -125,6 +125,9 @@ const blog = defineCollection({
       sources: z.array(z.object({ text: z.string(), url: z.string().url() })).default([]),
       featured: z.boolean().default(false),
       monthLabel: z.string().optional(), // legacy display override for the date
+      // Webflow replica: the date the live POST PAGE shows (Webflow "Published On", site time zone);
+      // the blog list cards show pubDate. Alpharetta 2026-11-29.
+      publishedLabel: z.string().optional(),
       // Webflow replica: the CMS item's createdOn. The Webflow blog lists sort by it (newest first)
       // while showing the first-publish date (pubDate), so listings sort by this when it is set.
       createdOn: z.coerce.date().optional(),

@@ -1,5 +1,6 @@
 ---
 name: "Senior Dogs 101: Common Health Issues to Look Out For"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-01-31"
 createdOn: "2023-01-31T04:52:42.017Z"
 titleTag: "Senior Dogs 101: Common Health Issues to Look Out For"

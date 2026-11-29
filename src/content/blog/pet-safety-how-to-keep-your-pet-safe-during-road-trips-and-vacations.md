@@ -1,5 +1,6 @@
 ---
 name: "Pet Safety: How to Keep Your Pet Safe During Road Trips and Vacations"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-08-28"
 createdOn: "2023-08-28T17:21:50.165Z"
 titleTag: "Traveling with Your Pet: Tips from Alpharetta Animal Hospital in Alpharetta, GA"

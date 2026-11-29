@@ -1,5 +1,6 @@
 ---
 name: "How Animal Hospitals Improve Your Pet’s Dental Health"
+publishedLabel: "August 12, 2026"
 pubDate: "2026-08-12"
 createdOn: "2026-08-12T16:07:37.698Z"
 titleTag: "How Animal Hospitals Improve Your Pet’s Dental Health | Alph"

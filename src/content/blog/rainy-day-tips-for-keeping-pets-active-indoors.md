@@ -1,5 +1,6 @@
 ---
 name: "Rainy Day Tips for Keeping Pets Active Indoors"
+publishedLabel: "November 25, 2026"
 pubDate: "2026-11-25"
 createdOn: "2026-11-25T18:23:38.000Z"
 titleTag: "Rainy Day Tips for Keeping Pets Active Indoors | Alpharetta "

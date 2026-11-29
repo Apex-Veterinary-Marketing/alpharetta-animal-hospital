@@ -1,5 +1,6 @@
 ---
 name: "Pet Microchipping: Importance and How it Works"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-05-22"
 createdOn: "2023-09-27T18:47:08.807Z"
 titleTag: "Pet Microchipping: Why it Matters and How it Works at Alpharetta Animal Hospital"

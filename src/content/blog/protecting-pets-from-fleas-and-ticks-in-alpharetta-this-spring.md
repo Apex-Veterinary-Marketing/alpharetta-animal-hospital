@@ -1,5 +1,6 @@
 ---
 name: "Protecting Pets From Fleas and Ticks in Alpharetta This Spring"
+publishedLabel: "April 22, 2026"
 pubDate: "2026-04-22"
 createdOn: "2026-04-22T10:03:55.484Z"
 titleTag: "Protecting Pets From Fleas and Ticks in Alpharetta This Spri"

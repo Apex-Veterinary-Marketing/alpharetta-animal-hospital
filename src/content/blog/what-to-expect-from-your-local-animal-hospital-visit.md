@@ -1,5 +1,6 @@
 ---
 name: "What to Expect From Your Local Animal Hospital Visit"
+publishedLabel: "November 11, 2026"
 pubDate: "2026-11-11"
 createdOn: "2026-11-11T17:07:36.798Z"
 titleTag: "What to Expect From Your Local Animal Hospital Visit | Alpha"

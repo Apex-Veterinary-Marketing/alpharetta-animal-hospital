@@ -1,5 +1,6 @@
 ---
 name: "The Role of Nutrition in Preventing and Managing Chronic Pet Diseases: A Comprehensive Guide"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-02-14"
 createdOn: "2023-09-27T18:47:03.976Z"
 titleTag: "The Role of Nutrition in Preventing and Managing Chronic Pet Diseases | Alpharetta Animal Hospital"

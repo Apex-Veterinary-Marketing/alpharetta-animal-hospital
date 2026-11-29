@@ -1,5 +1,6 @@
 ---
 name: "Why Grooming Your Cat is Essential for Their Health and Happiness"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-03-01"
 createdOn: "2023-03-01T00:17:06.502Z"
 titleTag: "Why Grooming Your Cat is Essential for Their Health and Happiness"

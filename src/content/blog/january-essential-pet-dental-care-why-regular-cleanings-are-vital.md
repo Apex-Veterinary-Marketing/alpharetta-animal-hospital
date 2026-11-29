@@ -1,5 +1,6 @@
 ---
 name: "Essential Pet Dental Care: Why Regular Cleanings Are Vital"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-01-24"
 createdOn: "2023-09-27T18:47:05.053Z"
 titleTag: "Essential Pet Dental Care at Alpharetta Animal Hospital: Schedule a Cleaning Today"

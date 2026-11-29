@@ -1,5 +1,6 @@
 ---
 name: "Keep Your Pup Safe This Summer: 10 Essential Safety Tips for Dogs"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-05-31"
 createdOn: "2023-05-31T20:47:58.535Z"
 titleTag: "Keep Your Pup Safe This Summer: 10 Essential Safety Tips for Dogs"

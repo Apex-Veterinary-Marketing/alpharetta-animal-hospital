@@ -1,5 +1,6 @@
 ---
 name: "How to Spot Pain in Cats and Dogs"
+publishedLabel: "December 2, 2025"
 pubDate: "2025-10-08"
 createdOn: "2025-10-08T10:07:39.190Z"
 titleTag: "How to Spot Pain in Cats and Dogs"

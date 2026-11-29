@@ -1,5 +1,6 @@
 ---
 name: "Pet First Aid: How to Handle Common Emergencies at Home"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-06-26"
 createdOn: "2023-09-27T18:47:06.951Z"
 titleTag: "Pet First Aid: How to Handle Emergencies at Alpharetta Animal Hospital"

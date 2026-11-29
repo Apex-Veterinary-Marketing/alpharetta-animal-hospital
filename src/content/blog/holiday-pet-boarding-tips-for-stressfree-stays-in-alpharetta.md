@@ -1,5 +1,6 @@
 ---
 name: "Holiday Pet Boarding: Tips for Stress-Free Stays in Alpharetta"
+publishedLabel: "December 24, 2025"
 pubDate: "2025-12-24"
 createdOn: "2025-12-24T11:03:49.025Z"
 titleTag: "Holiday Pet Boarding: Tips for Stress-Free Stays in Alpharetta"

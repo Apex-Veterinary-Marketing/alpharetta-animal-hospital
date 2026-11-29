@@ -1,5 +1,6 @@
 ---
 name: "Everything You Need to Know About Adopting a New Pet"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-01-19"
 createdOn: "2023-01-19T02:51:28.045Z"
 titleTag: "Everything You Need to Know About Adopting a New Pet"

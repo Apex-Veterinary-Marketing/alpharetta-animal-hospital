@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition: How to Recognize and Treat Nutritional Deficiencies in Pets"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-08-28"
 createdOn: "2023-08-28T17:14:02.480Z"
 titleTag: "Ensure Your Pet's Health with Proper Nutrition - Alpharetta Animal Hospital - Veterinarian Care"

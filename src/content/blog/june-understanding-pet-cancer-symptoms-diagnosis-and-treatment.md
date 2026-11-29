@@ -1,5 +1,6 @@
 ---
 name: "Understanding Pet Cancer: Symptoms, Diagnosis, and Treatment"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-06-05"
 createdOn: "2023-09-27T18:47:07.511Z"
 titleTag: "Pet Cancer: Symptoms, Diagnosis, & Treatment at Alpharetta Animal Hospital - Get Expert Care for Your Furry Friend"

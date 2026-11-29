@@ -1,5 +1,6 @@
 ---
 name: "How Animal Hospitals Keep Pets Safe in Summer Heat"
+publishedLabel: "August 5, 2026"
 pubDate: "2026-08-05"
 createdOn: "2026-08-05T19:20:43.805Z"
 titleTag: "How Animal Hospitals Keep Pets Safe in Summer Heat | Alphare"

@@ -1,5 +1,6 @@
 ---
 name: "Pet Safety: How to Keep Your Pet Safe During Back-to-School Season"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-09-13"
 createdOn: "2023-09-27T18:47:12.823Z"
 titleTag: "Pet Safety During Back-to-School: Tips from Alpharetta Animal Hospital"

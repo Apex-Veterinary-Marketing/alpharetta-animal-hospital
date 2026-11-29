@@ -1,5 +1,6 @@
 ---
 name: "The Importance of Preventive Care in Pets: How to Keep Your Pet Healthy and Happy"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-08-28"
 createdOn: "2023-08-28T16:38:49.926Z"
 titleTag: "The Importance of Preventive Care for Pets: Alpharetta Animal Hospital's Commitment to Your Furry Friend's Health"

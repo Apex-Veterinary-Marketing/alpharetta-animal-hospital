@@ -1,5 +1,6 @@
 ---
 name: "Pet Dental Health: Why Cleanings Matter in Alpharetta’s Humid May"
+publishedLabel: "May 20, 2026"
 pubDate: "2026-05-20"
 createdOn: "2026-05-20T18:07:34.729Z"
 titleTag: "Pet Dental Health: Why Cleanings Matter in Alpharetta’s Humi"

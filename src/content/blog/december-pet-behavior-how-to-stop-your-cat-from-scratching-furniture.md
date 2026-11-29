@@ -1,5 +1,6 @@
 ---
 name: "Pet Behavior: How to Stop Your Cat from Scratching Furniture"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-12-27"
 createdOn: "2023-09-27T18:47:02.618Z"
 titleTag: "Redirect Cat Scratching from Furniture: Tips from Alpharetta Animal Hospital"

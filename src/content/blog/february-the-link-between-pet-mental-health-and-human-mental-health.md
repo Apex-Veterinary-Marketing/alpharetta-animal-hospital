@@ -1,5 +1,6 @@
 ---
 name: "The Link Between Pet Mental Health and Human Mental Health"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-02-21"
 createdOn: "2023-09-27T18:47:03.756Z"
 titleTag: "Pet & Human Mental Health: Comprehensive Care at Alpharetta Animal Hospital - 80 Milton Avenue Alpharetta, GA 30009"

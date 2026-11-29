@@ -1,5 +1,6 @@
 ---
 name: "What To Expect at Your Local Animal Hospital in Alpharetta"
+publishedLabel: "June 10, 2026"
 pubDate: "2026-06-10"
 createdOn: "2026-06-10T16:05:29.641Z"
 titleTag: "What To Expect at Your Local Animal Hospital in Alpharetta |"

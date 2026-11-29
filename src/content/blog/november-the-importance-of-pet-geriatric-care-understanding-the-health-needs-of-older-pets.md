@@ -1,5 +1,6 @@
 ---
 name: "The Importance of Pet Geriatric Care: Understanding the Health Needs of Older Pets"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-11-01"
 createdOn: "2023-09-27T18:47:10.637Z"
 titleTag: "Pet Geriatric Care: Essential for Happy & Healthy Aging at Alpharetta Animal Hospital"

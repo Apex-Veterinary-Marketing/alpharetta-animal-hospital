@@ -1,5 +1,6 @@
 ---
 name: "Pet Poison Prevention: Common Household Items that can be Dangerous for Pets"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-04-24"
 createdOn: "2023-09-27T18:47:00.685Z"
 titleTag: "Pet Poison Prevention at Alpharetta Animal Hospital: Common Household Hazards"

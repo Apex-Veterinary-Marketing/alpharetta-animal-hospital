@@ -1,5 +1,6 @@
 ---
 name: "The Benefits of Pet Therapy: Enhancing Mental and Physical Health with Animal Companionship"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-03-13"
 createdOn: "2023-09-27T18:47:08.026Z"
 titleTag: "Experience the Healing Benefits of Pet Therapy at Alpharetta Animal Hospital for Enhanced Mental & Physical Health"

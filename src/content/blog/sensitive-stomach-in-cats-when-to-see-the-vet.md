@@ -1,5 +1,6 @@
 ---
 name: "Sensitive Stomach in Cats: When to See the Vet"
+publishedLabel: "November 18, 2026"
 pubDate: "2026-11-18"
 createdOn: "2026-11-18T17:07:06.625Z"
 titleTag: "Sensitive Stomach in Cats: When to See the Vet | Alpharetta "

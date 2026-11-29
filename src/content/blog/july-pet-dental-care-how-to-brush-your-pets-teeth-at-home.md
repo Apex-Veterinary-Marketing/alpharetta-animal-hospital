@@ -1,5 +1,6 @@
 ---
 name: "Pet Dental Care: How to Brush Your Pet's Teeth at Home"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-07-10"
 createdOn: "2023-09-27T18:47:06.351Z"
 titleTag: "Prioritize Pet Dental Care: Tips for Brushing Teeth at Alpharetta Animal Hospital"

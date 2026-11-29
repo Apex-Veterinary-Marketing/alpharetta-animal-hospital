@@ -1,5 +1,6 @@
 ---
 name: "Pet Nutrition for a Healthy Weight: Expert Tips and Advice from Alpharetta Animal Hospital"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-01-17"
 createdOn: "2023-09-27T18:47:05.118Z"
 titleTag: "Pet Nutrition for a Healthy Weight | Expert Tips from Alpharetta Animal Hospital"

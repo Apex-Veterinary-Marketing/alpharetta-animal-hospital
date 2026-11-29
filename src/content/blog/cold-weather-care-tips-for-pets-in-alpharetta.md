@@ -1,5 +1,6 @@
 ---
 name: "Cold Weather Care Tips for Pets in Alpharetta"
+publishedLabel: "March 25, 2026"
 pubDate: "2026-03-25"
 createdOn: "2026-03-25T10:03:19.881Z"
 titleTag: "Cold Weather Care Tips for Pets in Alpharetta"

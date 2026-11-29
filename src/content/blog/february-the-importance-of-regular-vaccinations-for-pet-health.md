@@ -1,5 +1,6 @@
 ---
 name: "The Importance of Regular Vaccinations for Pet Health"
+publishedLabel: "August 23, 2024"
 pubDate: "2024-02-28"
 createdOn: "2023-09-27T18:47:03.646Z"
 titleTag: "The Importance of Regular Vaccinations for Pet Health"

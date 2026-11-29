@@ -1,5 +1,6 @@
 ---
 name: "How to Spot and Treat Heatstroke in Dogs"
+publishedLabel: "August 23, 2024"
 pubDate: "2023-03-30"
 createdOn: "2023-03-30T03:35:10.672Z"
 titleTag: "How to Spot and Treat Heatstroke in Dogs"

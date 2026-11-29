@@ -1,5 +1,6 @@
 ---
 name: "How to Choose the Right Animal Hospital in Alpharetta"
+publishedLabel: "June 3, 2026"
 pubDate: "2026-06-03"
 createdOn: "2026-06-03T16:05:50.307Z"
 titleTag: "How to Choose the Right Animal Hospital in Alpharetta | Alph"
@@ -34,5 +35,5 @@ thumbnailAlt: "How to Choose the Right Animal Hospital in Alpharetta"
 <p>While Alpharetta Animal Hospital is committed to providing comprehensive care during regular business hours, some situations require immediate attention outside of normal hours. In those cases, knowing the location of a trusted emergency clinic in Alpharetta or the surrounding communities can make all the difference. Keep your veterinarian’s contact information handy and ask about their recommendations for after-hours care, so you are prepared if an urgent situation arises.</p>
 <h2 id="why-alpharetta-animal-hospital-is-the-right-choice">Why Alpharetta Animal Hospital Is the Right Choice</h2>
 <p>When searching for an animal hospital in Alpharetta, you want a practice that delivers not only excellent medical care, but also genuine compassion and support for your pet’s unique needs. Alpharetta Animal Hospital is dedicated to serving pets and families throughout Alpharetta and surrounding communities with a full spectrum of veterinary services. Our experienced team of veterinarians, state-of-the-art facilities, and client-focused approach ensure your dog or cat receives the highest quality care possible. Whether you are scheduling a routine dental cleaning, addressing a sudden health concern, or simply looking for a “vet near me” you can trust, we are here to help every step of the way.</p>
-<p>If you are ready to give your dog or cat the personalized attention and expert care they deserve, schedule an appointment with our veterinary team today. You can reach Alpharetta Animal Hospital at <a href="tel:+17704757613">(770) 475-7613</a> or visit us at our convenient <a href="https://www.google.com/maps/search/?api=1&amp;query=Alpharetta%2C+GA%2C+Alpharetta+Animal+Hospital">Alpharetta, GA</a> location. Let us be your partner in keeping your pet healthy and happy for years to come.</p>
+<p>If you are ready to give your dog or cat the personalized attention and expert care they deserve, schedule an appointment with our veterinary team today. You can reach Alpharetta Animal Hospital at <a href="tel:+17703434121">(770) 475-7613</a> or visit us at our convenient <a href="https://www.google.com/maps/search/?api=1&amp;query=Alpharetta%2C+GA%2C+Alpharetta+Animal+Hospital">Alpharetta, GA</a> location. Let us be your partner in keeping your pet healthy and happy for years to come.</p>
 
