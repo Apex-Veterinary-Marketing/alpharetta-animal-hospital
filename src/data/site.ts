@@ -123,7 +123,7 @@ export const siteInfo: SiteInfo = {
   googleRating: 4.8, // the floating pill's static fallback on live
   googleWidgetId: "ChIJdy0sv6R19YgRbQVHll09ba0",
   cityState: "Alpharetta, GA",
-  url: "https://www.alpharettaanimalhospital.com", // live apex redirects to www
+  url: "https://alpharettaanimalhospital.com", // live apex redirects to www
   logoColor: "/logo-color.png",
   gtmId: "GTM-KX4VZWN",
   pharmacyUrl: "https://alpharettaah.vetsfirstchoice.com/",
